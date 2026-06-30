@@ -1,0 +1,222 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_set_code_type_tx_pre_fork[fork_Cancun-state_test-tx_value_0]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29": {
+                "nonce": "0x00",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x41cf017e452a3fcc217d5766606da91e821350ea": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x32600055336001553460025500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x00",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x989680"
+            ],
+            "to": "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x41cf017e452a3fcc217d5766606da91e821350ea",
+                    "nonce": "0x01",
+                    "v": "0x01",
+                    "r": "0x29343313eeb8d00a4f351fd486f556dfdd8576ae882af83727089c864040abb6",
+                    "s": "0x4f3e79a8e68af880d654263575de834ae5a86e46b59524544398c96815fa2ae6",
+                    "signer": "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29",
+                    "yParity": "0x01"
+                }
+            ],
+            "sender": "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29",
+            "secretKey": "0xd5373e4857dd9acbbcda42f603592bd9d3ef6e184948677074018970f7c292e3"
+        },
+        "post": {
+            "Cancun": [
+                {
+                    "hash": "0xfc8e787d2c06e10d520c8a6a859d16017f628fb781caa3f46c0a8c2351db57c3",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c10180800783989680941ad9bc24818784172ff393bb6f89f094d4d2ca298080c0f85cf85a809441cf017e452a3fcc217d5766606da91e821350ea0101a029343313eeb8d00a4f351fd486f556dfdd8576ae882af83727089c864040abb6a04f3e79a8e68af880d654263575de834ae5a86e46b59524544398c96815fa2ae680a09e57474bc17276abce569e1280243d8befd4ecc1d831ef385eb2421069f2ea32a01a7e49a89dca48891045ee4c0d2635cd58bf12cc4917c80e9a864caf7f377472",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29": {
+                            "nonce": "0x00",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x41cf017e452a3fcc217d5766606da91e821350ea": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x32600055336001553460025500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.TYPE_4_TX_PRE_FORK"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xfecaf7fb81a068662750adb2b20a5f0e5f3bec1bbf2cc753609aa9618556f039",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Reject blocks with set code type transactions before the Prague fork.\n\n    This test was based on:\n    tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_self_sponsored_set_\n    code",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py#L2038",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_set_code_type_tx_pre_fork[fork_Cancun-state_test-tx_value_1]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29": {
+                "nonce": "0x00",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x41cf017e452a3fcc217d5766606da91e821350ea": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x32600055336001553460025500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x00",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x989680"
+            ],
+            "to": "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29",
+            "value": [
+                "0x01"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x41cf017e452a3fcc217d5766606da91e821350ea",
+                    "nonce": "0x01",
+                    "v": "0x01",
+                    "r": "0x29343313eeb8d00a4f351fd486f556dfdd8576ae882af83727089c864040abb6",
+                    "s": "0x4f3e79a8e68af880d654263575de834ae5a86e46b59524544398c96815fa2ae6",
+                    "signer": "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29",
+                    "yParity": "0x01"
+                }
+            ],
+            "sender": "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29",
+            "secretKey": "0xd5373e4857dd9acbbcda42f603592bd9d3ef6e184948677074018970f7c292e3"
+        },
+        "post": {
+            "Cancun": [
+                {
+                    "hash": "0xfc8e787d2c06e10d520c8a6a859d16017f628fb781caa3f46c0a8c2351db57c3",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c10180800783989680941ad9bc24818784172ff393bb6f89f094d4d2ca290180c0f85cf85a809441cf017e452a3fcc217d5766606da91e821350ea0101a029343313eeb8d00a4f351fd486f556dfdd8576ae882af83727089c864040abb6a04f3e79a8e68af880d654263575de834ae5a86e46b59524544398c96815fa2ae680a01dfce099ce81365d772d2894b290cb7ef193a430b2a99c47993d56e1dfee9b12a008ce98157ff4654814ac5a94224cd966b07a5589d1cd1d7a0f4f83444a029a25",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29": {
+                            "nonce": "0x00",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x41cf017e452a3fcc217d5766606da91e821350ea": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x32600055336001553460025500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.TYPE_4_TX_PRE_FORK"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xbe3556b800aebba7179d36f179935deb8497ba73d4fc96c4ceea42e8de065f4f",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Reject blocks with set code type transactions before the Prague fork.\n\n    This test was based on:\n    tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_self_sponsored_set_\n    code",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py#L2038",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

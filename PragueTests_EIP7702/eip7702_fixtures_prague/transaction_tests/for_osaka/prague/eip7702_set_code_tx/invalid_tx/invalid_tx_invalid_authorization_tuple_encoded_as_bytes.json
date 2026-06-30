@@ -1,0 +1,46 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_encoded_as_bytes[fork_Osaka-transaction_test-non_zero_address]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c301808007830186a09400000000000000000000000000000000000000008080c0f85eb85cf85a809400000000000000000000000000000000000000018080a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee62a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c580a00948059563d830057ad9b999e3c9daba268eb5bae7b58234b6977caa5497e4b5a03e14d70c17e41c9a1cb68dfa5d8b6f7d48f7ebe23a5c95b78c73ba876df66bba",
+        "_info": {
+            "hash": "0x0bd378eabb4b7726aa8c24a6645c3f1dac0aaf6038403b1db0a32e1a86e6c982",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is encoded in the outer element as bytes instead of a\n    list of elements.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L578",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_encoded_as_bytes[fork_Osaka-transaction_test-reset_delegation_address]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c301808007830186a09400000000000000000000000000000000000000008080c0f85eb85cf85a809400000000000000000000000000000000000000008080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebefa032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a01a02e7ec56184b6e8dd84edb09471f737492dbf4dc3127973a4f07c3ea91ab9f983a07f613ed9134f9a060bd466007600d4b4498a91a4450ca2a7089cecf40d22da46",
+        "_info": {
+            "hash": "0x5b6d578a223a414865257c62300d5b12c7912c001ff68a648d70a91e5d655a7b",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is encoded in the outer element as bytes instead of a\n    list of elements.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L578",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

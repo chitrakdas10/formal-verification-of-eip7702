@@ -1,0 +1,994 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_set_code_from_account_with_non_delegating_code[fork_Prague-state_test-self_sponsored_False-CONTRACT]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                "nonce": "0x01",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x01",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x0186a0"
+            ],
+            "to": "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x37f536464af59c8d7358cae965f92cbeadd58dcb",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0xe6b3dc978564403f222c3c059122c4d8a59a790b8e73caf9da156e86428a64f6",
+                    "s": "0x27b643bd32c065223a30e282d76a9b271d5ce9e47c2b5504a64faedcdc3ae3dd",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                }
+            ],
+            "sender": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+            "secretKey": "0x8b818d865b9e029d41a85045c77586a7d41c33dbc527afc606a46d5a3583da7a"
+        },
+        "post": {
+            "Prague": [
+                {
+                    "hash": "0x9dbd208f9bb2a6dd5b9c81c1d615f442719e024122c98e82fa8b42c650b246cc",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c101018007830186a09443e6f595ac8e8c6e584c7a2d9949a6bfae8c42878080c0f85cf85a809437f536464af59c8d7358cae965f92cbeadd58dcb8080a0e6b3dc978564403f222c3c059122c4d8a59a790b8e73caf9da156e86428a64f6a027b643bd32c065223a30e282d76a9b271d5ce9e47c2b5504a64faedcdc3ae3dd80a012ddb8fd0f6769db8e4d4187332bf46a84c6ac30287f9043fa7f5497139ea717a00d60304ed6a0a27492e3c1067d26a501ea142bdeb63c27a01bec0c36c6f21d75",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.SENDER_NOT_EOA"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x26b128f269c77fc91628c9b10cf0c6b5a93cc4c30239060612bd0f3014fb569f",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test that a transaction is correctly rejected, if the sender account has a\n    non-delegating code set.\n\n    The auth transaction is sent from sender which has contract code (not\n    delegating) But at the same time it has auth tuple that will point this\n    sender account To be eoa, delegation, contract .. etc",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs.py#L3985",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_set_code_from_account_with_non_delegating_code[fork_Prague-state_test-self_sponsored_False-EMPTY_ACCOUNT]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                "nonce": "0x01",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x01",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x0186a0"
+            ],
+            "to": "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x95d1be958d22adf294428c13cc71d89ff320bfd3",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0xd23f505a17ce45d5dda5a34b563fb3b0121b4aae9312be288393a65f3b1ed9ef",
+                    "s": "0x50a821a4a8b4d9338c71f60f9e5698a6b6a43bf823675c4a2bc79d900107b555",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                }
+            ],
+            "sender": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+            "secretKey": "0x8b818d865b9e029d41a85045c77586a7d41c33dbc527afc606a46d5a3583da7a"
+        },
+        "post": {
+            "Prague": [
+                {
+                    "hash": "0x3d99e1f5c81541f7f1faa25276e8f053fbd48ab69843029569ec5e6a047e78be",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c101018007830186a09443e6f595ac8e8c6e584c7a2d9949a6bfae8c42878080c0f85cf85a809495d1be958d22adf294428c13cc71d89ff320bfd38080a0d23f505a17ce45d5dda5a34b563fb3b0121b4aae9312be288393a65f3b1ed9efa050a821a4a8b4d9338c71f60f9e5698a6b6a43bf823675c4a2bc79d900107b55580a0b35fe3ae39bdf07577be9b6b27d19ab750e83c23ddb5440d94f3694c98c69358a0737ffdd67ed21b36f363ccbc4b2055e1684530a926383a1fd762a832cdce23dd",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.SENDER_NOT_EOA"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x581b61adcae1cadb1a7326858bfd5476e03cb64b86d4b604df96299a1e64cf17",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test that a transaction is correctly rejected, if the sender account has a\n    non-delegating code set.\n\n    The auth transaction is sent from sender which has contract code (not\n    delegating) But at the same time it has auth tuple that will point this\n    sender account To be eoa, delegation, contract .. etc",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs.py#L3985",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_set_code_from_account_with_non_delegating_code[fork_Prague-state_test-self_sponsored_False-EOA]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                "nonce": "0x01",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0xf36afef4dcb45e52f80cb039335952f77cec8960": {
+                "nonce": "0x00",
+                "balance": "0x01",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x01",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x0186a0"
+            ],
+            "to": "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0xf36afef4dcb45e52f80cb039335952f77cec8960",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0x73d5dcbc38e5026ab0ffab6f54fe9278d102214472f4e3853240eb1ee3354a0c",
+                    "s": "0xe0914e1cad5c2a1e408c1fd6f10596f6e3561a352a316ed95028cb12587715",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                }
+            ],
+            "sender": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+            "secretKey": "0x8b818d865b9e029d41a85045c77586a7d41c33dbc527afc606a46d5a3583da7a"
+        },
+        "post": {
+            "Prague": [
+                {
+                    "hash": "0x2b6921d94859d495a504c6fe076cfb049e7916a9ed05e13d0d855090ea5c44e0",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c001018007830186a09443e6f595ac8e8c6e584c7a2d9949a6bfae8c42878080c0f85bf8598094f36afef4dcb45e52f80cb039335952f77cec89608080a073d5dcbc38e5026ab0ffab6f54fe9278d102214472f4e3853240eb1ee3354a0c9fe0914e1cad5c2a1e408c1fd6f10596f6e3561a352a316ed95028cb1258771501a0b0fffcad212d3f9a9d8fc3f05c93b25f85c5b3c00c0491ca76f667ed0e3c5371a077f0ce8364afcf8555df88877bce56f7bdfc19105f8f033ea9b092255762c17f",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0xf36afef4dcb45e52f80cb039335952f77cec8960": {
+                            "nonce": "0x00",
+                            "balance": "0x01",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.SENDER_NOT_EOA"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xb8a8c464bc906d5cd18415c5d14ed5ff8095dc8ccb019353599441977bac3ce8",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test that a transaction is correctly rejected, if the sender account has a\n    non-delegating code set.\n\n    The auth transaction is sent from sender which has contract code (not\n    delegating) But at the same time it has auth tuple that will point this\n    sender account To be eoa, delegation, contract .. etc",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs.py#L3985",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_set_code_from_account_with_non_delegating_code[fork_Prague-state_test-self_sponsored_False-EOA_WITH_SET_CODE]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                "nonce": "0x01",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x8710ba9f320bf5af7fb6b092e9f4628347030457": {
+                "nonce": "0x01",
+                "balance": "0x01",
+                "code": "0xef010095d1be958d22adf294428c13cc71d89ff320bfd3",
+                "storage": {}
+            },
+            "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x01",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x0186a0"
+            ],
+            "to": "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x8710ba9f320bf5af7fb6b092e9f4628347030457",
+                    "nonce": "0x00",
+                    "v": "0x01",
+                    "r": "0xaeb4b19664fc7dcc4c44831231a913aa17f7007499d1cbb5bd6869472df3c4be",
+                    "s": "0x66cb1794708837c04b33ac02b6e8b68b61be0d8ff543216d9eb69138decdf201",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x01"
+                }
+            ],
+            "sender": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+            "secretKey": "0x8b818d865b9e029d41a85045c77586a7d41c33dbc527afc606a46d5a3583da7a"
+        },
+        "post": {
+            "Prague": [
+                {
+                    "hash": "0x271af6e3d95b850fbb12b5a72fb884e48bbb7c01f97afc1485d33bb58c7f1b70",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c101018007830186a09443e6f595ac8e8c6e584c7a2d9949a6bfae8c42878080c0f85cf85a80948710ba9f320bf5af7fb6b092e9f46283470304578001a0aeb4b19664fc7dcc4c44831231a913aa17f7007499d1cbb5bd6869472df3c4bea066cb1794708837c04b33ac02b6e8b68b61be0d8ff543216d9eb69138decdf20180a00f165b480f187731f6d9f3ec2cf5e04e0c5bcc0ca0af1535f0768fbc030f5e9aa0757d6991f8db9b25788a4839adfabd43eaa66ef59ee529fa723998bce39059c0",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x8710ba9f320bf5af7fb6b092e9f4628347030457": {
+                            "nonce": "0x01",
+                            "balance": "0x01",
+                            "code": "0xef010095d1be958d22adf294428c13cc71d89ff320bfd3",
+                            "storage": {}
+                        },
+                        "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.SENDER_NOT_EOA"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x924f3d8e76424da1a6a8783e839d6b1aa8e3f8c8e644a8910b3a1ebc45619328",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test that a transaction is correctly rejected, if the sender account has a\n    non-delegating code set.\n\n    The auth transaction is sent from sender which has contract code (not\n    delegating) But at the same time it has auth tuple that will point this\n    sender account To be eoa, delegation, contract .. etc",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs.py#L3985",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_set_code_from_account_with_non_delegating_code[fork_Prague-state_test-self_sponsored_True-CONTRACT]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                "nonce": "0x01",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x01",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x0186a0"
+            ],
+            "to": "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x37f536464af59c8d7358cae965f92cbeadd58dcb",
+                    "nonce": "0x01",
+                    "v": "0x00",
+                    "r": "0xc0dfda4720e6c2a0ee8cef80ff2184620216fd3e526d01c9f2fe7c667790a80d",
+                    "s": "0x60c3643dcf0097125e268d50a2fe042d48106884dbfb0ca68374329d8d5506d2",
+                    "signer": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+                    "yParity": "0x00"
+                }
+            ],
+            "sender": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+            "secretKey": "0x8b818d865b9e029d41a85045c77586a7d41c33dbc527afc606a46d5a3583da7a"
+        },
+        "post": {
+            "Prague": [
+                {
+                    "hash": "0x9dbd208f9bb2a6dd5b9c81c1d615f442719e024122c98e82fa8b42c650b246cc",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c101018007830186a09443e6f595ac8e8c6e584c7a2d9949a6bfae8c42878080c0f85cf85a809437f536464af59c8d7358cae965f92cbeadd58dcb0180a0c0dfda4720e6c2a0ee8cef80ff2184620216fd3e526d01c9f2fe7c667790a80da060c3643dcf0097125e268d50a2fe042d48106884dbfb0ca68374329d8d5506d201a0df1fb0139179aac6274fb708f44f9890ff5dc850346ebfc0d1ae311ff4b2cb60a061e91e1935823ca72769b44421a4010618b1eaa66121b9c6c07d4c8ab4c10b33",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x37f536464af59c8d7358cae965f92cbeadd58dcb": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.SENDER_NOT_EOA"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x59caa049183c11c6db2a1d029bcfe9f9684f3ac20781bb1418eec8d14a9ca51e",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test that a transaction is correctly rejected, if the sender account has a\n    non-delegating code set.\n\n    The auth transaction is sent from sender which has contract code (not\n    delegating) But at the same time it has auth tuple that will point this\n    sender account To be eoa, delegation, contract .. etc",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs.py#L3985",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_set_code_from_account_with_non_delegating_code[fork_Prague-state_test-self_sponsored_True-EMPTY_ACCOUNT]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                "nonce": "0x01",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x01",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x0186a0"
+            ],
+            "to": "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x95d1be958d22adf294428c13cc71d89ff320bfd3",
+                    "nonce": "0x01",
+                    "v": "0x01",
+                    "r": "0x1ebbd55da66eecdfbd8b1cf568b6369c49dff8a4484ab32913b60c9ee4558b6f",
+                    "s": "0x297821056f0f827fa94a02bac094beb3c10123013873bf42ac0d5d165ba79d84",
+                    "signer": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+                    "yParity": "0x01"
+                }
+            ],
+            "sender": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+            "secretKey": "0x8b818d865b9e029d41a85045c77586a7d41c33dbc527afc606a46d5a3583da7a"
+        },
+        "post": {
+            "Prague": [
+                {
+                    "hash": "0x3d99e1f5c81541f7f1faa25276e8f053fbd48ab69843029569ec5e6a047e78be",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c101018007830186a09443e6f595ac8e8c6e584c7a2d9949a6bfae8c42878080c0f85cf85a809495d1be958d22adf294428c13cc71d89ff320bfd30101a01ebbd55da66eecdfbd8b1cf568b6369c49dff8a4484ab32913b60c9ee4558b6fa0297821056f0f827fa94a02bac094beb3c10123013873bf42ac0d5d165ba79d8480a0f38a8fbebea4c3f7db0ff00516438ca0ec38f191db14897e10521baa923db17da07fac26019eb97d92e62c38cceca46b6e904a1df9ce02ade8c726f3ceec5c792f",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.SENDER_NOT_EOA"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0x126445dc1053d621a3939fcc10712e86fa4a17488f5e2d641edfdca05513efba",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test that a transaction is correctly rejected, if the sender account has a\n    non-delegating code set.\n\n    The auth transaction is sent from sender which has contract code (not\n    delegating) But at the same time it has auth tuple that will point this\n    sender account To be eoa, delegation, contract .. etc",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs.py#L3985",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_set_code_from_account_with_non_delegating_code[fork_Prague-state_test-self_sponsored_True-EOA]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                "nonce": "0x01",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0xf36afef4dcb45e52f80cb039335952f77cec8960": {
+                "nonce": "0x00",
+                "balance": "0x01",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x01",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x0186a0"
+            ],
+            "to": "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0xf36afef4dcb45e52f80cb039335952f77cec8960",
+                    "nonce": "0x01",
+                    "v": "0x01",
+                    "r": "0xb21748f4e8a0b818ae46858f0ad2e103a3170d13b56457be20ad5aa8e96cedd4",
+                    "s": "0x7a212c3a24fdeaa8da781d6db8d25616a95ca1a6c225dee219284003cdd5e751",
+                    "signer": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+                    "yParity": "0x01"
+                }
+            ],
+            "sender": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+            "secretKey": "0x8b818d865b9e029d41a85045c77586a7d41c33dbc527afc606a46d5a3583da7a"
+        },
+        "post": {
+            "Prague": [
+                {
+                    "hash": "0x2b6921d94859d495a504c6fe076cfb049e7916a9ed05e13d0d855090ea5c44e0",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c101018007830186a09443e6f595ac8e8c6e584c7a2d9949a6bfae8c42878080c0f85cf85a8094f36afef4dcb45e52f80cb039335952f77cec89600101a0b21748f4e8a0b818ae46858f0ad2e103a3170d13b56457be20ad5aa8e96cedd4a07a212c3a24fdeaa8da781d6db8d25616a95ca1a6c225dee219284003cdd5e75180a03fec7c9eba138f6aaa2485f91372964a57f847b16afe15d174ffc728ff86dfa6a030b4f5bde5000fb73035df85dbd6499af9367196806d5664af7d0587e2e010b9",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0xf36afef4dcb45e52f80cb039335952f77cec8960": {
+                            "nonce": "0x00",
+                            "balance": "0x01",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.SENDER_NOT_EOA"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xc4bf53730b45abdadfa414b3a4e474707aea8429550bec758145f45e3a6232d1",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test that a transaction is correctly rejected, if the sender account has a\n    non-delegating code set.\n\n    The auth transaction is sent from sender which has contract code (not\n    delegating) But at the same time it has auth tuple that will point this\n    sender account To be eoa, delegation, contract .. etc",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs.py#L3985",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_set_code_from_account_with_non_delegating_code[fork_Prague-state_test-self_sponsored_True-EOA_WITH_SET_CODE]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                "nonce": "0x01",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x00",
+                "storage": {}
+            },
+            "0x8710ba9f320bf5af7fb6b092e9f4628347030457": {
+                "nonce": "0x01",
+                "balance": "0x01",
+                "code": "0xef010095d1be958d22adf294428c13cc71d89ff320bfd3",
+                "storage": {}
+            },
+            "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005500",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x01",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x0186a0"
+            ],
+            "to": "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x8710ba9f320bf5af7fb6b092e9f4628347030457",
+                    "nonce": "0x01",
+                    "v": "0x00",
+                    "r": "0xda515ad8182372d96b05ff44146e5dccf7dbcd84c4c40fdaafcb54ef33053085",
+                    "s": "0x60458448e3747f3e55e9e41e34d5d0287a0deaccddd110de815dd9dce6f2224e",
+                    "signer": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+                    "yParity": "0x00"
+                }
+            ],
+            "sender": "0x24a9739be85c066b28681c1c8c3d56eb750f30ab",
+            "secretKey": "0x8b818d865b9e029d41a85045c77586a7d41c33dbc527afc606a46d5a3583da7a"
+        },
+        "post": {
+            "Prague": [
+                {
+                    "hash": "0x271af6e3d95b850fbb12b5a72fb884e48bbb7c01f97afc1485d33bb58c7f1b70",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "txbytes": "0x04f8c101018007830186a09443e6f595ac8e8c6e584c7a2d9949a6bfae8c42878080c0f85cf85a80948710ba9f320bf5af7fb6b092e9f46283470304570180a0da515ad8182372d96b05ff44146e5dccf7dbcd84c4c40fdaafcb54ef33053085a060458448e3747f3e55e9e41e34d5d0287a0deaccddd110de815dd9dce6f2224e80a0ebd6902cc09620dddaccf94c76319e1980b40b273e12a832cc4a1c38e3ad1d33a0625762f91f3b0ca55203ffc0f8232eeeb8d5a531f3e9026ccf1509927879e118",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x24a9739be85c066b28681c1c8c3d56eb750f30ab": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0x00",
+                            "storage": {}
+                        },
+                        "0x8710ba9f320bf5af7fb6b092e9f4628347030457": {
+                            "nonce": "0x01",
+                            "balance": "0x01",
+                            "code": "0xef010095d1be958d22adf294428c13cc71d89ff320bfd3",
+                            "storage": {}
+                        },
+                        "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005500",
+                            "storage": {}
+                        }
+                    },
+                    "expectException": "TransactionException.SENDER_NOT_EOA"
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xe77089bc186636725ffb760da2a5b4fac097c57d9274783a26c10cb0e1da90b0",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test that a transaction is correctly rejected, if the sender account has a\n    non-delegating code set.\n\n    The auth transaction is sent from sender which has contract code (not\n    delegating) But at the same time it has auth tuple that will point this\n    sender account To be eoa, delegation, contract .. etc",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs.py#L3985",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

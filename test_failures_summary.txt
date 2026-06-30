@@ -1,0 +1,184 @@
+Prague EIP-7702 Test Failure Summary
+====================================
+
+Source folder checked:
+  TestResultsPrague/
+
+Overall status from the recorded run
+------------------------------------
+
+Passed: 3130
+Failed semantic tests: 32
+Collection errors: 4
+Skipped: 0
+
+Important interpretation:
+  - The semantic test failures are all Osaka-specific.
+  - No Prague-specific semantic test failure appears in the recorded TestResults folder.
+  - The Prague entries listed below are collection errors caused by a missing fixture file, not execution/model mismatches.
+  - The Osaka semantic failures match the precompile difference between Prague and Osaka:
+      Prague = existing precompiles plus BLS12-381 precompiles at 0x0b..0x11.
+      Osaka  = Prague plus P256VERIFY at 0x0100, and changed MODEXP behavior/gas at 0x05.
+
+
+1. Collection Errors
+--------------------
+
+These are missing-file errors. They are not semantic execution failures.
+
+1.1 Blockchain test, Prague-specific
+  Fork: Prague
+  Test kind: blockchain test
+  Failure type: collection error / missing JSON file
+  Missing file:
+    PragueTests_EIP7702/eip7702_fixtures_prague/blockchain_tests/for_prague/prague/eip7702_set_code_tx/set_code_txs/set_code_multiple_valid_authorization_tuples_same_signer_increasing_nonce_self_sponsored.json
+
+1.2 State test, Prague-specific
+  Fork: Prague
+  Test kind: state test
+  Failure type: collection error / missing JSON file
+  Missing file:
+    PragueTests_EIP7702/eip7702_fixtures_prague/state_tests/for_prague/prague/eip7702_set_code_tx/set_code_txs/set_code_multiple_valid_authorization_tuples_same_signer_increasing_nonce_self_sponsored.json
+
+1.3 Blockchain test, Osaka-specific
+  Fork: Osaka
+  Test kind: blockchain test
+  Failure type: collection error / missing JSON file
+  Missing file:
+    PragueTests_EIP7702/eip7702_fixtures_prague/blockchain_tests/for_osaka/prague/eip7702_set_code_tx/set_code_txs/set_code_multiple_valid_authorization_tuples_same_signer_increasing_nonce_self_sponsored.json
+
+1.4 State test, Osaka-specific
+  Fork: Osaka
+  Test kind: state test
+  Failure type: collection error / missing JSON file
+  Missing file:
+    PragueTests_EIP7702/eip7702_fixtures_prague/state_tests/for_osaka/prague/eip7702_set_code_tx/set_code_txs/set_code_multiple_valid_authorization_tuples_same_signer_increasing_nonce_self_sponsored.json
+
+
+2. Semantic Failures: Blockchain Tests
+--------------------------------------
+
+All blockchain semantic failures are Osaka-specific.
+Failure reason in the result logs:
+  BlockException.INVALID_GAS_USED
+
+Why these failures are Osaka-specific:
+  Prague does not include the P256VERIFY precompile at 0x0100. Osaka adds it.
+  Osaka also changes MODEXP at 0x05, including gas behavior. Therefore failures
+  involving 0x0100 or Osaka-specific 0x05 gas behavior are not Prague-scope
+  failures.
+
+2.1 set_code_to_precompile.json
+  Fork: Osaka
+  Test kind: blockchain test
+  Failure type: semantic failure, invalid gas used
+  Prague-specific or Osaka-specific: Osaka-specific
+  Failed cases: 4
+  Precompile involved:
+    0x0000000000000000000000000000000000000100
+  Failed call opcodes:
+    CALL
+    CALLCODE
+    DELEGATECALL
+    STATICCALL
+
+2.2 call_to_precompile_in_pointer_context.json
+  Fork: Osaka
+  Test kind: blockchain test
+  Failure type: semantic failure, invalid gas used
+  Prague-specific or Osaka-specific: Osaka-specific
+  Failed cases: 8
+  Precompiles involved:
+    0x0000000000000000000000000000000000000005
+    0x0000000000000000000000000000000000000100
+  Failed sender/delegation combinations:
+    sender_is_auth_signer = false, sender_delegated = false
+    sender_is_auth_signer = false, sender_delegated = true
+    sender_is_auth_signer = true,  sender_delegated = false
+    sender_is_auth_signer = true,  sender_delegated = true
+  Note:
+    The four combinations fail for precompile 0x05 and again for precompile 0x0100.
+
+2.3 pointer_to_precompile.json
+  Fork: Osaka
+  Test kind: blockchain test
+  Failure type: semantic failure, invalid gas used
+  Prague-specific or Osaka-specific: Osaka-specific
+  Failed cases: 4
+  Precompile involved:
+    0x0000000000000000000000000000000000000100
+  Failed sender/delegation combinations:
+    sender_is_auth_signer = false, sender_delegated = false
+    sender_is_auth_signer = false, sender_delegated = true
+    sender_is_auth_signer = true,  sender_delegated = false
+    sender_is_auth_signer = true,  sender_delegated = true
+
+
+3. Semantic Failures: State Tests
+---------------------------------
+
+All state semantic failures are Osaka-specific.
+Failure reason in the result logs:
+  post-state mismatch
+
+Why these failures are Osaka-specific:
+  The state-test failures mirror the blockchain-test failures. They occur in
+  the same Osaka precompile areas: P256VERIFY at 0x0100 and changed MODEXP
+  behavior at 0x05.
+
+3.1 set_code_to_precompile.json
+  Fork: Osaka
+  Test kind: state test
+  Failure type: semantic failure, post-state mismatch
+  Prague-specific or Osaka-specific: Osaka-specific
+  Failed cases: 4
+  Precompile involved:
+    0x0000000000000000000000000000000000000100
+  Failed call opcodes:
+    CALL
+    CALLCODE
+    DELEGATECALL
+    STATICCALL
+
+3.2 call_to_precompile_in_pointer_context.json
+  Fork: Osaka
+  Test kind: state test
+  Failure type: semantic failure, post-state mismatch
+  Prague-specific or Osaka-specific: Osaka-specific
+  Failed cases: 8
+  Precompiles involved:
+    0x0000000000000000000000000000000000000005
+    0x0000000000000000000000000000000000000100
+  Failed sender/delegation combinations:
+    sender_is_auth_signer = false, sender_delegated = false
+    sender_is_auth_signer = false, sender_delegated = true
+    sender_is_auth_signer = true,  sender_delegated = false
+    sender_is_auth_signer = true,  sender_delegated = true
+  Note:
+    The four combinations fail for precompile 0x05 and again for precompile 0x0100.
+
+3.3 pointer_to_precompile.json
+  Fork: Osaka
+  Test kind: state test
+  Failure type: semantic failure, post-state mismatch
+  Prague-specific or Osaka-specific: Osaka-specific
+  Failed cases: 4
+  Precompile involved:
+    0x0000000000000000000000000000000000000100
+  Failed sender/delegation combinations:
+    sender_is_auth_signer = false, sender_delegated = false
+    sender_is_auth_signer = false, sender_delegated = true
+    sender_is_auth_signer = true,  sender_delegated = false
+    sender_is_auth_signer = true,  sender_delegated = true
+
+
+4. Scope Interpretation
+-----------------------
+
+For a Prague-scope EIP-7702 verification claim:
+  - The 32 semantic failures are outside scope because they are Osaka-specific precompile tests.
+  - The 4 collection errors should be reported separately because they are missing fixture files, not model execution failures.
+  - The recorded result does not show Prague-specific semantic failures.
+
+
+The remaining semantic failures in this run are confined to Osaka-specific precompile fixtures. They mainly involve the Osaka-only P256VERIFY precompile at 0x0100 and pointer/precompile-context cases involving MODEXP at 0x05, whose Osaka gas behavior differs from Prague. These cases are outside the Prague hard-fork scope of this work. A small number of collection errors are caused by missing fixture files and are reported separately from semantic execution failures.

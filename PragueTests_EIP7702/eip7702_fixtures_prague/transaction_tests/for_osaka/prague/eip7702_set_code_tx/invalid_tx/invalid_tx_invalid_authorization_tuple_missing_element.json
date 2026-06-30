@@ -1,0 +1,266 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-non_zero_address-missing_address]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8ac01808007830186a09400000000000000000000000000000000000000008080c0f847f845808080a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee62a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c580a0b2e571d893a36d179df54c949fa1bd70953c258301c6b6bda30d2a0d58f5ef7ea01788d72a3061445332b78f7f5c8c9c150aeed14d7081474bccc063b0f0de5d37",
+        "_info": {
+            "hash": "0xa72cf740df1b39a7a2a3a8fac7bbfdb2d1076c6a76d5022fb6ca60584e33560c",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-non_zero_address-missing_chain_id]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c001808007830186a09400000000000000000000000000000000000000008080c0f85bf8599400000000000000000000000000000000000000018080a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee62a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c580a01d1330bf4e7b48703e5beb85b476734e5832b40f157cfa56c10f70e07948da39a03e9466b269839a7e7a9af7923a84e0cdc1617b5def6d880285591b256100ff81",
+        "_info": {
+            "hash": "0x2aad6fd01fc514173ebfa8aca03d0c99445c48201b1ae4a34acf2c84269eb2f1",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-non_zero_address-missing_nonce]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c001808007830186a09400000000000000000000000000000000000000008080c0f85bf8598094000000000000000000000000000000000000000180a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee62a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c580a018cbea7e1e91260179b347cd7ee7fc86f1efce327c5a6ecb0c143198f14632d6a037a4436e645515a326d6079335adbecc3df14dd291fbeafd99074094fa13f9be",
+        "_info": {
+            "hash": "0x9eeb8b065fd4cd5f047e54f57b3d5a10bc44f014ab0d615ebf89cb8b2386dd3c",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-non_zero_address-missing_signature_r]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8a001808007830186a09400000000000000000000000000000000000000008080c0f83bf839809400000000000000000000000000000000000000018080a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c501a00c7d22fc525d938e6c671d071b7e04c0007f2ac66a5c70896c42929e1b141a42a0164c976a4f8b3610bd498751c866dc5ed46d373c3be82750952bb5590cea582b",
+        "_info": {
+            "hash": "0xa15da26bb6dac10055f398fd1f434135e9c220ad973d8382efe67fa8e666555c",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-non_zero_address-missing_signature_s]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8a001808007830186a09400000000000000000000000000000000000000008080c0f83bf839809400000000000000000000000000000000000000018080a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee6201a0d4e6afab7af0ba74352230a74dca88701ea3dfdcdd9f9e3aedfc7ef00e93a8bea026c011775b2dc2e03a05008c4c55f007ae33b50d1bc5ca25640ab7ff3b4f84d7",
+        "_info": {
+            "hash": "0x5d5b75db2d5dc29f1f5d455b9522458e806bda04b8c25eb39efd7a94e5704828",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-non_zero_address-missing_signature_y_parity]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c001808007830186a09400000000000000000000000000000000000000008080c0f85bf8598094000000000000000000000000000000000000000180a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee62a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c580a018cbea7e1e91260179b347cd7ee7fc86f1efce327c5a6ecb0c143198f14632d6a037a4436e645515a326d6079335adbecc3df14dd291fbeafd99074094fa13f9be",
+        "_info": {
+            "hash": "0x9eeb8b065fd4cd5f047e54f57b3d5a10bc44f014ab0d615ebf89cb8b2386dd3c",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-reset_delegation_address-missing_address]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8ac01808007830186a09400000000000000000000000000000000000000008080c0f847f845808080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebefa032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a80a08aeef4ccf14db9c64f1930efa42d4ca32fbd72c7e887c53a93d29f0aff526d0fa00f246804f8ca1d6284c1ab4b28dbcaea0b0c0a9deaf59bc34c5ff24375aa5f84",
+        "_info": {
+            "hash": "0xc725d29b5682496f65cac712dfb5b517049c65bfb21f54d319a2cb7c98ca8d8e",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-reset_delegation_address-missing_chain_id]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c001808007830186a09400000000000000000000000000000000000000008080c0f85bf8599400000000000000000000000000000000000000008080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebefa032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a80a0b093c27e4298ac773f218dc1c80cc6fd3f47fdd9a5d7c8e0723fa9ac285a4720a0470cb3d074ce2ca51dd020a02d72edab8f595fd14962d461279617bcb0440827",
+        "_info": {
+            "hash": "0xbe068878d80ce4c8e6a2f0ae5d0c5074bb76ced4cd1b8a0215ba9e7cb7cfc7c3",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-reset_delegation_address-missing_nonce]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c001808007830186a09400000000000000000000000000000000000000008080c0f85bf8598094000000000000000000000000000000000000000080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebefa032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a80a04cc24a61181d934c365185ea70d6b790f39ee8a2076af6b39d581ca474eb4bb2a05bd07016605917fb9fbcac02849511f0dd7bc88392b9ac2ec072c5d5550084ae",
+        "_info": {
+            "hash": "0xdf99cf5ddb2717f62c2aa20ba0b25edf586df1f8c55b1b0cedd03b5b0cfdfc97",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-reset_delegation_address-missing_signature_r]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8a001808007830186a09400000000000000000000000000000000000000008080c0f83bf839809400000000000000000000000000000000000000008080a032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a01a0d8bb719de7105e601d0cc46e587d12cca8aa6358e72d6f7d6708dffd1e891cc5a05b652ebc49462bb9e0eefa8573fcb4ed26cc4522fba9104ecc0eda00267e728d",
+        "_info": {
+            "hash": "0x62c93062ccc00304991620cae135bb6939e88838402b02a79c01a979563de5d1",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-reset_delegation_address-missing_signature_s]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8a001808007830186a09400000000000000000000000000000000000000008080c0f83bf839809400000000000000000000000000000000000000008080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebef80a084ec93ad30eb01f04b8b8ecb6e93ef4ab34a804b2a982380b109f424438d1830a027f580d7414f2a7ca202f01f4bd84f989b533870a6589023c6a8c53bec15feab",
+        "_info": {
+            "hash": "0x14165d7395bf9cb2966deffa6ab53d578eaaf67f34cfb803acee9a46f20d7e46",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_missing_element[fork_Osaka-transaction_test-reset_delegation_address-missing_signature_y_parity]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c001808007830186a09400000000000000000000000000000000000000008080c0f85bf8598094000000000000000000000000000000000000000080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebefa032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a80a04cc24a61181d934c365185ea70d6b790f39ee8a2076af6b39d581ca474eb4bb2a05bd07016605917fb9fbcac02849511f0dd7bc88392b9ac2ec072c5d5550084ae",
+        "_info": {
+            "hash": "0xdf99cf5ddb2717f62c2aa20ba0b25edf586df1f8c55b1b0cedd03b5b0cfdfc97",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to miss one element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L513",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

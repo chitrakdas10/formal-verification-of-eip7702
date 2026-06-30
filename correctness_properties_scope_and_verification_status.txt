@@ -1,0 +1,260 @@
+Correctness properties: scope and formal verification status
+============================================================
+
+This file records the scope and verification status of the three
+correctness-property Lean files:
+
+  EvmYul/EVM/CorrectnessProperty1/AuthorizationTupleSafety.lean
+  EvmYul/EVM/CorrectnessProperty2/DelegationPersistence.lean
+  EvmYul/EVM/CorrectnessProperty3/DelegationResolutionSafety.lean
+
+It is not presented as an independent external review.  It is a scope and
+traceability record written to make clear:
+
+  - what each Lean file proves;
+  - which real model definitions the proofs are connected to;
+  - which helper definitions and helper theorems are used;
+  - what can be claimed;
+  - what remains outside scope.
+
+
+1. Formal checking status
+-------------------------
+
+The three correctness-property files typecheck directly:
+
+  lake env lean EvmYul/EVM/CorrectnessProperty1/AuthorizationTupleSafety.lean
+  lake env lean EvmYul/EVM/CorrectnessProperty2/DelegationPersistence.lean
+  lake env lean EvmYul/EVM/CorrectnessProperty3/DelegationResolutionSafety.lean
+
+The theorem modules can also be built as Lake targets:
+
+  lake build +EvmYul.EVM.CorrectnessProperty1.AuthorizationTupleSafety:olean +EvmYul.EVM.CorrectnessProperty2.DelegationPersistence:olean +EvmYul.EVM.CorrectnessProperty3.DelegationResolutionSafety:olean
+
+The three proof files were checked for common proof holes and unsafe escapes
+with:
+
+  Select-String -Path EvmYul\EVM\CorrectnessProperty1\AuthorizationTupleSafety.lean,EvmYul\EVM\CorrectnessProperty2\DelegationPersistence.lean,EvmYul\EVM\CorrectnessProperty3\DelegationResolutionSafety.lean -Pattern "sorry|admit|axiom|unsafe|opaque|set_option"
+
+This scan returned no matches in the three correctness-property files.
+
+The public theorem declarations were checked with #print axioms.  The reported
+dependencies were limited to standard Lean foundations such as:
+
+  propext
+  Classical.choice
+  Quot.sound
+
+No public theorem in these files depends on sorryAx or on a project-specific
+axiom.
+
+
+2. Correctness Property 1: authorization-list processing
+--------------------------------------------------------
+
+Lean file:
+
+  EvmYul/EVM/CorrectnessProperty1/AuthorizationTupleSafety.lean
+
+Main real model anchor:
+
+  process_authorizations
+
+Other real model/helper anchors:
+
+  processAuthorizationTuple
+  process_authorizations_singleton_eq_step
+  head_tail_decomposition_for_authorization_lists
+  validAuthorizationSubstate
+  accessedAuthorizationSubstate
+  authorizationRecoveredAuthority
+  authorizationRecoveredAuthorities
+  authorizationRefundContribution
+  authorizationNonceIncrement
+  authorizationLastValidCode
+  authorizationNextCode
+
+Public theorem family:
+
+  valid_tuple_nonzero_authorization_effects
+  valid_tuple_zero_address_authorization_effects
+  invalid_tuple_skips_account_update_and_continues
+  whole_list_accessed_authority_property
+  whole_list_refund_counter_property
+  whole_list_authority_nonce_property
+  failed_tuple_continuation
+  last_valid_occurrence_determines_final_code
+
+What is proved:
+
+  CP1 proves selected authorization-list processing properties over the real
+  process_authorizations transition.  The single-tuple theorems prove the
+  exact singleton output for successful nonzero-target and zero-target
+  authorization tuples.  The invalid-tuple theorem proves the exact singleton
+  result for the modeled invalid tuple cases.  The failed-tuple continuation
+  theorem then connects such a failed head step to processing the remaining
+  list.  The list-level theorems prove accessed-authority membership, refund
+  accumulation, nonce increments, failed-tuple continuation, and
+  last-valid-code behavior for repeated authorities.
+
+Claim:
+
+  Given the modeled branch assumptions, the Lean file proves that
+  process_authorizations has the selected EIP-7702 authorization-list effects
+  on account code, account nonce, accessed accounts, and refund balance.
+
+Limitations:
+
+  CP1 does not prove cryptographic correctness of keccak, ECDSA, or
+  recover_authority.  It does not prove payload execution, failed-execution
+  rollback, delegated-code execution, post-execution cleanup, full transaction
+  validity, full EIP-7702 correctness, full EVM correctness, or full Ethereum
+  protocol correctness.
+
+
+3. Correctness Property 2: persistence across failed/reverted execution boundary
+--------------------------------------------------------------------------------
+
+Lean file:
+
+  EvmYul/EVM/CorrectnessProperty2/DelegationPersistence.lean
+
+Main real model anchors:
+
+  process_authorizations
+  Lambda
+  Theta
+  get_effective_toExecute
+
+CP2 boundary and predicate anchors:
+
+  creationExecutionBoundary
+  callExecutionBoundary
+  failedExecutionBoundary
+  authorizationCodeEffectPresent
+
+Public theorem family:
+
+  single_authorization_code_effect_survives_failed_execution
+  authorization_list_code_effects_survive_failed_execution
+
+Important helper theorem:
+
+  failedExecutionBoundary_selects_post_authorization_state
+
+What is proved:
+
+  CP2 proves a boundary-level persistence property.  It starts from a
+  post-authorization state sigma_auth in which a code update is already
+  present.  It then proves that the same code update remains
+  present in the state selected by the modeled failed or reverted execution
+  boundary.
+
+Branches represented:
+
+  Lambda error
+  transaction-level Theta error
+  Lambda revert-shaped unsuccessful result
+  transaction-level Theta revert-shaped unsuccessful result
+
+Claim:
+
+  Given a code update already present in the post-authorization state produced
+  by process_authorizations, the Lean file proves that the modeled
+  failed/reverted execution boundary selects a state in which that update is
+  still present.
+
+Limitations:
+
+  CP2 does not prove which authorization tuples create the code update; that is
+  the role of CP1.  It does not prove the internal correctness of Lambda or
+  Theta, successful execution behavior, post-execution cleanup preservation,
+  full Upsilon final-state correctness, full EVM correctness, or full Ethereum
+  protocol correctness.
+
+
+4. Correctness Property 3: delegation-resolution behavior
+---------------------------------------------------------
+
+Lean file:
+
+  EvmYul/EVM/CorrectnessProperty3/DelegationResolutionSafety.lean
+
+Main real model anchors:
+
+  step
+  call
+  effectiveToExecute
+  delegationTargetOfCode?
+  delegationTargets
+  CdelegationResolution
+  Caccess
+  isDelegationDesignationCode
+
+Helper-path anchors:
+
+  delegatedCallAccess
+  transactionDestinationDelegationAccess
+  senderCodeRejectedByEip7702OriginationCheck
+
+Public theorem family:
+
+  call_opcode_branch_invokes_shared_call_helper
+  callcode_opcode_branch_invokes_shared_call_helper
+  delegatecall_opcode_branch_invokes_shared_call_helper
+  staticcall_opcode_branch_invokes_shared_call_helper
+  affected_entry_points_follow_delegation_pointer
+  precompile_delegation_selects_empty_code
+  delegation_resolution_stops_after_first_target
+  delegated_resolution_warm_or_cold_target_cost
+  delegated_call_target_is_accessed
+  transaction_destination_delegation_target_is_accessed
+  delegation_indicator_sender_code_not_rejected
+  non_delegation_code_rejected_by_origination_exception
+
+What is proved:
+
+  CP3 proves selected execution-time properties of already-present delegation
+  indicators.  It proves that the affected call-like opcode branches enter the
+  shared call helper, that effective-code lookup follows a delegation target,
+  that precompile delegation selects empty code, that resolution is one-hop,
+  that warm/cold delegated-target access cost is selected as modeled, that
+  selected helper paths insert the delegated target into accessedAccounts, and
+  that the modified sender-code exception permits delegation-designation code
+  while rejecting nonempty non-delegation code.
+
+Claim:
+
+  Given the modeled branch assumptions, the Lean file proves selected
+  delegation-resolution and access-update properties over the execution-time
+  model definitions used for EIP-7702 delegation behavior.
+
+Limitations:
+
+  Some access-update and sender-code rejection theorems are helper-path
+  claims.  They isolate update expressions or Boolean checks used by the model
+  and should not be described as full final-state theorems for arbitrary call,
+  Theta, or Upsilon executions.  CP3 does not prove full EVM bytecode execution
+  correctness, full call success behavior, full Theta correctness, full
+  transaction admission correctness, authorization-list processing,
+  failed-execution rollback persistence, post-execution cleanup, full
+  EIP-7702 correctness, or full Ethereum protocol correctness.
+
+
+5. Overall claim
+----------------
+
+Together, the three correctness-property files prove selected EIP-7702
+properties over the current Lean model:
+
+  CP1: authorization-list processing effects;
+  CP2: persistence of post-authorization code updates across the modeled
+       failed/reverted execution boundary;
+  CP3: selected execution-time delegation-resolution behavior.
+
+The correct overall wording is:
+
+  Given the Lean definitions and the stated scopes, Lean proves the selected
+  EIP-7702 correctness properties represented by the theorem files.  These
+  results support the EIP-7702 extension of the model, but they do not amount
+  to complete verification of EIP-7702, the full EVM, or the Ethereum protocol.

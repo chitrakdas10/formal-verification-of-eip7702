@@ -1,0 +1,331 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs.py::test_set_code_multiple_valid_authorization_tuples_first_invalid_same_signer[fork_Prague-state_test]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160005500",
+                "storage": {}
+            },
+            "0x6280aceac5db12798d67870e2447ac01ab4e316a": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160015500",
+                "storage": {}
+            },
+            "0xd64d5b56749107eb98eabdc6174fc5dc95e32c91": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160025500",
+                "storage": {}
+            },
+            "0x5b26da5b1080ba37e7708225df9ca6f57ff4daa6": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160035500",
+                "storage": {}
+            },
+            "0x1f4fcc43e096c61294e35dbb992d8b977e1f9c51": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160045500",
+                "storage": {}
+            },
+            "0xf727cc99ddaf5483da777bc3dac0adc49f431979": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160055500",
+                "storage": {}
+            },
+            "0x33e8949e1654f83eddd2e287a90abc61315af3aa": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160065500",
+                "storage": {}
+            },
+            "0x3f68d6aa19bab2d1fd1a7bbbcfb500f51d64285c": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160075500",
+                "storage": {}
+            },
+            "0xe6ee42a697f9602356c4b7fd208d4e3b353ec045": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160085500",
+                "storage": {}
+            },
+            "0x04a2f29573a84b913fcc243f18b627c2bc745f27": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160095500",
+                "storage": {}
+            },
+            "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29": {
+                "nonce": "0x00",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x00",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x989680"
+            ],
+            "to": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287",
+                    "nonce": "0x01",
+                    "v": "0x00",
+                    "r": "0xcc552ac3bf3c1ffdc9205c3288268f544ca9aaa9331c6beed9cdfa6928b0b15d",
+                    "s": "0x2cf19c949d8c5fe3f2ddddff59101575e71777b8e65fe5cfb4e6f3efd8155593",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x6280aceac5db12798d67870e2447ac01ab4e316a",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0x843fa26f2dbf1ed228ce3adc4de522580da466226b45bde7d996e4c6c33d26f3",
+                    "s": "0x40c1b983ced1e15692637aad85166577332603cfe64b50ed58335095d73b2b59",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0xd64d5b56749107eb98eabdc6174fc5dc95e32c91",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0x5d3f313720abb7cc3188af9b69dd35e26ffb98c91f81d80ee97ab8dbd3c99e2b",
+                    "s": "0x7fb7157358540e9e5b2e2722acf05b2d6e5bcaac4ae513684accafb806d38f88",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x5b26da5b1080ba37e7708225df9ca6f57ff4daa6",
+                    "nonce": "0x00",
+                    "v": "0x01",
+                    "r": "0x8a536b11263309b4de4be142cfed0973f96abb1db3892f6434287de0e070f587",
+                    "s": "0x5e9e3445f7c048805fd1d3fe215727d7303e7661a7ed68525bda5cda447b30da",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x01"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x1f4fcc43e096c61294e35dbb992d8b977e1f9c51",
+                    "nonce": "0x00",
+                    "v": "0x01",
+                    "r": "0x4695a80f705d031e0e914e03b9ed82bdfc4ea568d2269eb5849511471dede65b",
+                    "s": "0x32b3d6c79f10d8b6613c9e19ca9dc5d95c4aa6ef72e018deebf20633543b27f5",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x01"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0xf727cc99ddaf5483da777bc3dac0adc49f431979",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0xf01aca077a09da8d5e5ff93b2ce19650a22f2e6e7c9f25191e336ba105bc4cb4",
+                    "s": "0x66e3a16fa56b367fcc347344f7939612310d66411cfedae3bab0556745a4a9c3",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x33e8949e1654f83eddd2e287a90abc61315af3aa",
+                    "nonce": "0x00",
+                    "v": "0x01",
+                    "r": "0x87ad5668c9542a2e7dbc1a684b87e592379e4da0ddc631a0038e90ed8af1977b",
+                    "s": "0x0130372dcf9a9de7ba09332991b93337b97921e0973aae04bf7b6d99afff737c",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x01"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x3f68d6aa19bab2d1fd1a7bbbcfb500f51d64285c",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0x329ce487162c9dff987cbfb48e934e1f868e7f644f441334406e128b841f614f",
+                    "s": "0x776f285ece0f4161b303fcd4e471e10165c6c8c2952dd5622717a1ed9e4b2666",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0xe6ee42a697f9602356c4b7fd208d4e3b353ec045",
+                    "nonce": "0x00",
+                    "v": "0x00",
+                    "r": "0xe20d7702d8757cc5ef07dea529fbad7a08e11b59ef79dd9f33071cec267d8378",
+                    "s": "0x131a77dddcc86ced949d39f67b7ccdec2bd67709a9167d29f66d5ebbd256ae24",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x00"
+                },
+                {
+                    "chainId": "0x00",
+                    "address": "0x04a2f29573a84b913fcc243f18b627c2bc745f27",
+                    "nonce": "0x00",
+                    "v": "0x01",
+                    "r": "0xc582db3d92ffafa1013e606d328d550f6c40674e4160eea23ae688a8c76cdd56",
+                    "s": "0x3150f4db404c0998dfed6e3e4ec635a433c94658264823e16cf853722b56938b",
+                    "signer": "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b",
+                    "yParity": "0x01"
+                }
+            ],
+            "sender": "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29",
+            "secretKey": "0xd5373e4857dd9acbbcda42f603592bd9d3ef6e184948677074018970f7c292e3"
+        },
+        "post": {
+            "Prague": [
+                {
+                    "hash": "0x511ec26d79aa48f0d930346557e16be72c5d164e5233070401f8de96917eff9e",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "receipt": {
+                        "transactionHash": "0xd3a716b403cae7e14b3755f0c2ef62b1fdcf8fe6745025de72d20344ce03932a",
+                        "type": "0x04",
+                        "cumulativeGasUsed": "0x0478f2",
+                        "bloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+                        "logs": [],
+                        "status": true,
+                        "rlp": "0x04f9010901830478f2b9010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0"
+                    },
+                    "txbytes": "0x04f903fe018080078398968094c0f6dc9e5836f54caadbf59cc69346c508e1992b8080c0f90398f85a809443e6f595ac8e8c6e584c7a2d9949a6bfae8c42870180a0cc552ac3bf3c1ffdc9205c3288268f544ca9aaa9331c6beed9cdfa6928b0b15da02cf19c949d8c5fe3f2ddddff59101575e71777b8e65fe5cfb4e6f3efd8155593f85a80946280aceac5db12798d67870e2447ac01ab4e316a8080a0843fa26f2dbf1ed228ce3adc4de522580da466226b45bde7d996e4c6c33d26f3a040c1b983ced1e15692637aad85166577332603cfe64b50ed58335095d73b2b59f85a8094d64d5b56749107eb98eabdc6174fc5dc95e32c918080a05d3f313720abb7cc3188af9b69dd35e26ffb98c91f81d80ee97ab8dbd3c99e2ba07fb7157358540e9e5b2e2722acf05b2d6e5bcaac4ae513684accafb806d38f88f85a80945b26da5b1080ba37e7708225df9ca6f57ff4daa68001a08a536b11263309b4de4be142cfed0973f96abb1db3892f6434287de0e070f587a05e9e3445f7c048805fd1d3fe215727d7303e7661a7ed68525bda5cda447b30daf85a80941f4fcc43e096c61294e35dbb992d8b977e1f9c518001a04695a80f705d031e0e914e03b9ed82bdfc4ea568d2269eb5849511471dede65ba032b3d6c79f10d8b6613c9e19ca9dc5d95c4aa6ef72e018deebf20633543b27f5f85a8094f727cc99ddaf5483da777bc3dac0adc49f4319798080a0f01aca077a09da8d5e5ff93b2ce19650a22f2e6e7c9f25191e336ba105bc4cb4a066e3a16fa56b367fcc347344f7939612310d66411cfedae3bab0556745a4a9c3f85a809433e8949e1654f83eddd2e287a90abc61315af3aa8001a087ad5668c9542a2e7dbc1a684b87e592379e4da0ddc631a0038e90ed8af1977ba00130372dcf9a9de7ba09332991b93337b97921e0973aae04bf7b6d99afff737cf85a80943f68d6aa19bab2d1fd1a7bbbcfb500f51d64285c8080a0329ce487162c9dff987cbfb48e934e1f868e7f644f441334406e128b841f614fa0776f285ece0f4161b303fcd4e471e10165c6c8c2952dd5622717a1ed9e4b2666f85a8094e6ee42a697f9602356c4b7fd208d4e3b353ec0458080a0e20d7702d8757cc5ef07dea529fbad7a08e11b59ef79dd9f33071cec267d8378a0131a77dddcc86ced949d39f67b7ccdec2bd67709a9167d29f66d5ebbd256ae24f85a809404a2f29573a84b913fcc243f18b627c2bc745f278001a0c582db3d92ffafa1013e606d328d550f6c40674e4160eea23ae688a8c76cdd56a03150f4db404c0998dfed6e3e4ec635a433c94658264823e16cf853722b56938b80a0a5551dd0d9e0491d8a7bb39559493db53b786d788cd013f60c8f4624338780dda00497f1fb9f582c2f7d22a934178674f5a49ac85d88a84bbcef99f67b5e78ba22",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x43e6f595ac8e8c6e584c7a2d9949a6bfae8c4287": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160005500",
+                            "storage": {}
+                        },
+                        "0x6280aceac5db12798d67870e2447ac01ab4e316a": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160015500",
+                            "storage": {}
+                        },
+                        "0xd64d5b56749107eb98eabdc6174fc5dc95e32c91": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160025500",
+                            "storage": {}
+                        },
+                        "0x5b26da5b1080ba37e7708225df9ca6f57ff4daa6": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160035500",
+                            "storage": {}
+                        },
+                        "0x1f4fcc43e096c61294e35dbb992d8b977e1f9c51": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160045500",
+                            "storage": {}
+                        },
+                        "0xf727cc99ddaf5483da777bc3dac0adc49f431979": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160055500",
+                            "storage": {}
+                        },
+                        "0x33e8949e1654f83eddd2e287a90abc61315af3aa": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160065500",
+                            "storage": {}
+                        },
+                        "0x3f68d6aa19bab2d1fd1a7bbbcfb500f51d64285c": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160075500",
+                            "storage": {}
+                        },
+                        "0xe6ee42a697f9602356c4b7fd208d4e3b353ec045": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160085500",
+                            "storage": {}
+                        },
+                        "0x04a2f29573a84b913fcc243f18b627c2bc745f27": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160095500",
+                            "storage": {}
+                        },
+                        "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5de80b162",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0xc0f6dc9e5836f54caadbf59cc69346c508e1992b": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0xef01006280aceac5db12798d67870e2447ac01ab4e316a",
+                            "storage": {
+                                "0x01": "0x01"
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xdbf45d346ad9d8ebb88512c7483ddbfaead4715826468804ba0e10f86662bdc2",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test setting the code of an account with multiple authorization tuples from\n    the same signer but the first tuple is invalid.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs.py#L2164",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

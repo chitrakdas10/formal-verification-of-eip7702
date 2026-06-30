@@ -1,0 +1,134 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_nonce_as_list[fork_Prague-transaction_test-non_zero_address-nonce=empty-list]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c101808007830186a09400000000000000000000000000000000000000008080c0f85cf85a80940000000000000000000000000000000000000001c080a08832ec8cdf9ac882fea78c213385a8173ee6880a747af7c3b4f13977a2b9365fa02bc80c07fd29b83b92f8fa7c2c5b089dbd8ac42f3857acc5b3d8446f4cbb174280a0731ef41c9e21756bcf6a9bcfe759f90a0f004b58f3d0698efede8acf05f02af7a0320a586c89eae46bcd14a72682caa5873ebeeb146836d8457e9d8d935cee12b2",
+        "_info": {
+            "hash": "0x1f7e9aa82e134b74356c1f6c56bf922b49010163a758afd596edda19582c9189",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the nonce field of an authorization\n    overflows the maximum value.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L303",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_nonce_as_list[fork_Prague-transaction_test-non_zero_address-nonce=multi-element-list]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c301808007830186a09400000000000000000000000000000000000000008080c0f85ef85c80940000000000000000000000000000000000000001c2808080a0ddf40758e8046be904c1e810591827d0ac8a8e803888b2769bc2f68e17869321a04903572d1aeb8b0c594c551d519ac588e471446bca6a7d28fea0e49ac1d650e780a0e38202665fa1aaa5c0ab55f36f49d1fc98e46dcf55f4aad2a0c9d493216b778aa0227a66355c9d74254c518125231025e3f12b2387815730b28cc3c332614e0737",
+        "_info": {
+            "hash": "0x32974865ef9dd94bc58cb9c1c7ce580466ffc7b15a469139e470ac4793a8e464",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the nonce field of an authorization\n    overflows the maximum value.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L303",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_nonce_as_list[fork_Prague-transaction_test-non_zero_address-nonce=non-empty-list]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c201808007830186a09400000000000000000000000000000000000000008080c0f85df85b80940000000000000000000000000000000000000001c18001a0cb911eb8068023a90044147c340ab7a066aaac143124743ea6b22d66deabd1e3a0330bffc2b40afe46076706d8b0719144df733c4c2b14d2258d2fe5d041f8c18380a0366fcccc7e9474a7cd05970a150005e61c45955db55a6097d7fd1a7e85081b55a02c7789f6c2619791b5d06293235bc2366bdb8d967fa618b5372ec45e30249c8a",
+        "_info": {
+            "hash": "0x3a754c5786a9b76b244cf68ff55a308ee58e41cab2ab9436dd766872a90d5f46",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the nonce field of an authorization\n    overflows the maximum value.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L303",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_nonce_as_list[fork_Prague-transaction_test-reset_delegation_address-nonce=empty-list]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c101808007830186a09400000000000000000000000000000000000000008080c0f85cf85a80940000000000000000000000000000000000000000c080a0d6bc84c35537b896ad0853f3a688222aadeb68223a18ce2b03ea3617b561babda0136e12d301d6eef18737007d562280e9f69367a22dc339a1806ea26ba7e2f09b80a0836514c4fb9ca510df6d9841da24f5ffb5f43f9983b3038c61864e6e64832e18a03d53fd6a7ef400139af970f9d8fdafca15b54d88a719dcce9f3373d670b7d37c",
+        "_info": {
+            "hash": "0x2f13bbd040aab0a063385462c9dc65ff5aff2134a682a5ee15c2eb646b4a89f2",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the nonce field of an authorization\n    overflows the maximum value.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L303",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_nonce_as_list[fork_Prague-transaction_test-reset_delegation_address-nonce=multi-element-list]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c301808007830186a09400000000000000000000000000000000000000008080c0f85ef85c80940000000000000000000000000000000000000000c2808001a0d86430027e33c7fc56647e01e2d6bfbe7707fffb16f3c31f3605aa704a83ac2ca030ea69f3faee89a5d0c418ef49e665e18c5f11a225f746d223f981f19d190c2980a0b19d17e67933e8515cb0a7170b4801fefc6cf43841b6905ef8bac59053767b0ca0362fa8d861b38fdcd57ff852e7b24b9aef1bec2912b213600460dc94f981df38",
+        "_info": {
+            "hash": "0x92bcb8e17341df9338601461bd0ef91ac30acf0c8c3cf0421c07cb79d580d242",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the nonce field of an authorization\n    overflows the maximum value.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L303",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_nonce_as_list[fork_Prague-transaction_test-reset_delegation_address-nonce=non-empty-list]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c201808007830186a09400000000000000000000000000000000000000008080c0f85df85b80940000000000000000000000000000000000000000c18001a027bf0f0564dd293f90d6daf296ed33e10e43eb8396fa0d2bf4238ffd01708fe0a07284c728f1e0003bc09578c45300f979855e693a1e35181363817773f97a840680a00352ad5f0ee7f730271c465a4af440aa09468011156e04903799de82ceda4311a02c8bb21f6741e753a3e268906325ce445a2df3da45d37c1ccc32fbabf67e7c91",
+        "_info": {
+            "hash": "0x779c3d7f4279fe0c11ea92c3cd55bbf608334d44e9a712913ab2ad7d8c3ea868",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the nonce field of an authorization\n    overflows the maximum value.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L303",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

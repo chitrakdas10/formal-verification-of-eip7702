@@ -1,0 +1,24 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_empty_authorization_list[fork_Osaka-transaction_test]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_EMPTY_AUTHORIZATION_LIST"
+            }
+        },
+        "txbytes": "0x04f86401808007830186a09400000000000000000000000000000000000000008080c0c080a0614f4bd12df3abfa85e02304daab60ea1ec552b13ec11fb44659ea5d8ab085d3a0518ed380d166d4894aa573007a996c70f0fde582d5cfa160d21cbe65027d4681",
+        "_info": {
+            "hash": "0xe560e9132d84272cf9d8e21854044e0a1951ee63ef27a06b860a5b54be8fb0b6",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction with an empty authorization list.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L76",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

@@ -1,0 +1,161 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_call_followed_by_direct_call[fork_Osaka-state_test]": {
+        "env": {
+            "currentCoinbase": "0x2adc25665018aa1fe0e6bc666dac8fc2697ff9ba",
+            "currentGasLimit": "0x07270e00",
+            "currentNumber": "0x01",
+            "currentTimestamp": "0x03e8",
+            "currentRandom": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "currentDifficulty": "0x00",
+            "currentBaseFee": "0x07",
+            "currentExcessBlobGas": "0x00"
+        },
+        "pre": {
+            "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29": {
+                "nonce": "0x00",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x",
+                "storage": {}
+            },
+            "0xdd616a20f3b01fc95e6b1701d8a07331d06dd897": {
+                "nonce": "0x00",
+                "balance": "0x3635c9adc5dea00000",
+                "code": "0x",
+                "storage": {}
+            },
+            "0x07f621f272ac1aca36878f8cc261510c71cc2630": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x600160015401600155",
+                "storage": {}
+            },
+            "0xf99ac61349dab18181729f4b207e6b72e1297dc5": {
+                "nonce": "0x01",
+                "balance": "0x00",
+                "code": "0x5a6000600060006000600073dd616a20f3b01fc95e6b1701d8a07331d06dd897620186a0f1505a90036000555a600060006000600060007307f621f272ac1aca36878f8cc261510c71cc2630620186a0f1505a9003600155",
+                "storage": {}
+            }
+        },
+        "transaction": {
+            "nonce": "0x00",
+            "maxPriorityFeePerGas": "0x00",
+            "maxFeePerGas": "0x07",
+            "gasLimit": [
+                "0x2dc6c0"
+            ],
+            "to": "0xf99ac61349dab18181729f4b207e6b72e1297dc5",
+            "value": [
+                "0x00"
+            ],
+            "data": [
+                "0x"
+            ],
+            "accessLists": [
+                []
+            ],
+            "authorizationList": [
+                {
+                    "chainId": "0x00",
+                    "address": "0x07f621f272ac1aca36878f8cc261510c71cc2630",
+                    "nonce": "0x00",
+                    "v": "0x01",
+                    "r": "0x389e83863a83539e478a3536055fa32258dcea5e5bfa8657e277fe5f307aae1b",
+                    "s": "0x7788b8e036b00d6abee0a939b9dddb1498256f93a4e298691ba3599c565a76e4",
+                    "signer": "0xdd616a20f3b01fc95e6b1701d8a07331d06dd897",
+                    "yParity": "0x01"
+                }
+            ],
+            "sender": "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29",
+            "secretKey": "0xd5373e4857dd9acbbcda42f603592bd9d3ef6e184948677074018970f7c292e3"
+        },
+        "post": {
+            "Osaka": [
+                {
+                    "hash": "0xf5e120908c755c55a3a37c8350987036e53157baa21ba1076467f539fb5b1469",
+                    "logs": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+                    "receipt": {
+                        "transactionHash": "0x173dbfbc4114652f9eb99426d9f2f61d31affe9e28ffaa464f887297b55dbec8",
+                        "type": "0x04",
+                        "cumulativeGasUsed": "0x01e77c",
+                        "bloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+                        "logs": [],
+                        "status": true,
+                        "rlp": "0x04f90109018301e77cb9010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c0"
+                    },
+                    "txbytes": "0x04f8c101808007832dc6c094f99ac61349dab18181729f4b207e6b72e1297dc58080c0f85cf85a809407f621f272ac1aca36878f8cc261510c71cc26308001a0389e83863a83539e478a3536055fa32258dcea5e5bfa8657e277fe5f307aae1ba07788b8e036b00d6abee0a939b9dddb1498256f93a4e298691ba3599c565a76e401a0f010bd26b94ddbf6135f6e94eb8e6ddfd6fefc38c35fe16c25ba8541e933891aa0157a09e1f68f79df895104fae770ffe30b57618c55bd441f4ff2f350ca21b3d9",
+                    "indexes": {
+                        "data": 0,
+                        "gas": 0,
+                        "value": 0
+                    },
+                    "state": {
+                        "0x1ad9bc24818784172ff393bb6f89f094d4d2ca29": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5de92ab9c",
+                            "code": "0x",
+                            "storage": {}
+                        },
+                        "0xdd616a20f3b01fc95e6b1701d8a07331d06dd897": {
+                            "nonce": "0x01",
+                            "balance": "0x3635c9adc5dea00000",
+                            "code": "0xef010007f621f272ac1aca36878f8cc261510c71cc2630",
+                            "storage": {
+                                "0x01": "0x01"
+                            }
+                        },
+                        "0x07f621f272ac1aca36878f8cc261510c71cc2630": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x600160015401600155",
+                            "storage": {
+                                "0x01": "0x01"
+                            }
+                        },
+                        "0xf99ac61349dab18181729f4b207e6b72e1297dc5": {
+                            "nonce": "0x01",
+                            "balance": "0x00",
+                            "code": "0x5a6000600060006000600073dd616a20f3b01fc95e6b1701d8a07331d06dd897620186a0f1505a90036000555a600060006000600060007307f621f272ac1aca36878f8cc261510c71cc2630620186a0f1505a9003600155",
+                            "storage": {
+                                "0x00": "0x6105",
+                                "0x01": "0x56dd"
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        "config": {
+            "blobSchedule": {
+                "Cancun": {
+                    "target": "0x03",
+                    "max": "0x06",
+                    "baseFeeUpdateFraction": "0x32f0ed"
+                },
+                "Prague": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                },
+                "Osaka": {
+                    "target": "0x06",
+                    "max": "0x09",
+                    "baseFeeUpdateFraction": "0x4c6964"
+                }
+            },
+            "chainid": "0x01"
+        },
+        "_info": {
+            "hash": "0xaf40b652a8024b9aaa6d481eb29b2fac71d4253f9e617b499d09b19b3f5bfe6b",
+            "fixture-format": "state_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "If we first call by pointer then direct call, will the call/sload be hot\n    The direct call will warm because pointer access marks it warm But the\n    sload is still cold because storage marked hot from pointer's account in a\n    pointer call.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py#L879",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

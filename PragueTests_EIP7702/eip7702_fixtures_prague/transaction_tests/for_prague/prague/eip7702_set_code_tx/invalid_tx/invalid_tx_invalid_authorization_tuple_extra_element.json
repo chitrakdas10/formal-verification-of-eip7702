@@ -1,0 +1,90 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_extra_element[fork_Prague-transaction_test-non_zero_address-extra_element_value_0]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c201808007830186a09400000000000000000000000000000000000000008080c0f85df85b809400000000000000000000000000000000000000018080a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee62a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c58001a0e7952d9ccbf95f3b96a2680eac4523be648254d0b30419599fbac9a91d322637a01b70d7059a5179d57516690dbbb5bdccd323fd00a4749581dc4b811266bbf9f3",
+        "_info": {
+            "hash": "0x29bb3e7e5e951889a5e2fa583c5c42ebe0c08847fe2762fca8e22625bf332186",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to contain an extra element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L458",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_extra_element[fork_Prague-transaction_test-non_zero_address-extra_element_value_1]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c201808007830186a09400000000000000000000000000000000000000008080c0f85df85b809400000000000000000000000000000000000000018080a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee62a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c50101a051dee3003c9f3d57cbc8254badf9d8f167b69984d59346a7aca33bb67c7a71e3a0058105495ed59c724aa7c3752c6eeca7b7cef4da2a5430371e2789a535245f67",
+        "_info": {
+            "hash": "0x1a2b687062694e7d4830a9886a4bdfef81d98877c9298dfb0d7c05e8badab55d",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to contain an extra element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L458",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_extra_element[fork_Prague-transaction_test-reset_delegation_address-extra_element_value_0]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c201808007830186a09400000000000000000000000000000000000000008080c0f85df85b809400000000000000000000000000000000000000008080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebefa032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a8001a035b3fbcd4b3dd38851402b801e286deb17d8366b59f52b1a38c7096eca25164aa04c78aa4ebb203cd48fc366a5b00bab48bb104b66c97c689e65167b55d3fa242f",
+        "_info": {
+            "hash": "0x3ad92449a495464f578dc2acb47fa0df39092f29302416214fdde8fb84d73b89",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to contain an extra element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L458",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_authorization_tuple_extra_element[fork_Prague-transaction_test-reset_delegation_address-extra_element_value_1]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c201808007830186a09400000000000000000000000000000000000000008080c0f85df85b809400000000000000000000000000000000000000008080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebefa032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a0180a012d2c70e03a813b1fae984e730b6d3e425c4bd389469404b2fc698dcbc29dbf2a0453f1f85a44ff2fa1e78162ed750789c41bd7d804d3c66473d3e986e6bde7813",
+        "_info": {
+            "hash": "0x3ca5020c39ace14697d728d85fa09f78862857c600ddf931845cefa692d7be1c",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the authorization tuple field of the\n    type-4 transaction is serialized to contain an extra element.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L458",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

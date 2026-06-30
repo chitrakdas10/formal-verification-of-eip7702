@@ -1,0 +1,134 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_auth_chain_id_encoding[fork_Prague-transaction_test-non_zero_address-one_oversized_int]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c301808007830186a09400000000000000000000000000000000000000008080c0f85ef85c8200019400000000000000000000000000000000000000018080a0f9639aacaaf09f12a7f4e25a86e46de478cdfa964da13504d7f2305ef4dc3ae1a0632486c4b9b9a739aec4661aed59f20462ed53b911ab198f0e0a24a19d97aaff80a0ba57f96f4a904d5d623325e12a659c45b06405fee6375690373fe21b016fe6fba073f8fde5e7b8cc86f941bac2bf2ce7ad0ebc7c11591da7524ca0cc246d2bcde8",
+        "_info": {
+            "hash": "0x3e8066a67097b48bb39e9d66e8fc1a2f51db4f3342dabf82796b485e415ddd58",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the chain id field of an authorization has\n    an incorrect encoding.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L200",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_auth_chain_id_encoding[fork_Prague-transaction_test-non_zero_address-zero_oversized_int]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c301808007830186a09400000000000000000000000000000000000000008080c0f85ef85c8200009400000000000000000000000000000000000000018001a06884fb5f2e2d3e2f48089275f69bd0e35da4a91b35416fa90536d39c1d4c0fc2a01f6ad755286fc10584f1f7cdeb6745121e7311f3c9e0220e29384cf8b604dbbb80a0b4e315ecd971bd735958d32a3cd283994e19749b0e2bb210532c62a8ab34a5cea056a7ed0b8e76fc4d872411c166198cc4a0871556676cd599ebc884bf28c4e64f",
+        "_info": {
+            "hash": "0x197f4d8835ed1cdd0cb04af7b745662b150e67fe4d9fb7e4fe3c0dfc3e149131",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the chain id field of an authorization has\n    an incorrect encoding.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L200",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_auth_chain_id_encoding[fork_Prague-transaction_test-non_zero_address-zero_oversized_zero]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c101808007830186a09400000000000000000000000000000000000000008080c0f85cf85a009400000000000000000000000000000000000000018001a03e9c729e7481cc9ca52af5b46b7a68fc2d90c8a278fef2d963b45f4755e6c6f0a041974ed9a9f9264323a53b967dc53c6f6b04a6eede1a0e7e824ead70f7cb898e01a0c16a0612a7e45df01315da75325593fd9a0d7b6a81879cba3186c71a2859e78fa0199077ae091dd1b75596b62110d8c59b8fe524ef6f529b5fb315b8b0bdfbb3e9",
+        "_info": {
+            "hash": "0xaa4479f1adb019d229a95bdd73d830e7ae8d4bdde08e9d11d980e28a6ec5518f",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the chain id field of an authorization has\n    an incorrect encoding.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L200",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_auth_chain_id_encoding[fork_Prague-transaction_test-reset_delegation_address-one_oversized_int]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c301808007830186a09400000000000000000000000000000000000000008080c0f85ef85c8200019400000000000000000000000000000000000000008001a0e771e7afe2375e7c92e912d35254f5f22927017326851ce628ad3efe229d2b8ea0541124dad09b599a47c4c5fddb7c71ed5ceee3699e017c4dcbe27f147fcedc4801a03d8b6fc19d4bb9d32d00c19b93b4d0cefcba551ae4dcfde150c8cac68c1141dca04802a67a0bd08b943c8de68c083f07df3d114031329afe774b1ecdae6cf76029",
+        "_info": {
+            "hash": "0x8da837f36e29c969724939b67a2deaa891ff07a7103811cdad348604b198df73",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the chain id field of an authorization has\n    an incorrect encoding.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L200",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_auth_chain_id_encoding[fork_Prague-transaction_test-reset_delegation_address-zero_oversized_int]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c301808007830186a09400000000000000000000000000000000000000008080c0f85ef85c8200009400000000000000000000000000000000000000008080a08a358835252052f9f7863b7346c9bde4e282da07d10853e7b117cf5014a1da09a03864e1f4343b3daf6725276da17325e9c102ebac4e6cae80503f645a8720863480a0dbc620c9856f7a9596dafb3a054d59ecb3fb99a0b9c7a7e2dc660e5b3d73ce63a07fbb2caab8cb74669fb8f17e9613313d59652ab2d329f41560535c2db8d7a954",
+        "_info": {
+            "hash": "0x8d8f883f8650a0bc5acf466494077a71ad056febddc6fc08c7c10ae0df77d65d",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the chain id field of an authorization has\n    an incorrect encoding.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L200",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_auth_chain_id_encoding[fork_Prague-transaction_test-reset_delegation_address-zero_oversized_zero]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c101808007830186a09400000000000000000000000000000000000000008080c0f85cf85a009400000000000000000000000000000000000000008080a06dad91bb0023e4af4995e36448806a26f3f85e8891a330d46604cf075ebb65f6a00a5d3859043ca719be05134a950cc7b8470525c6df76ec62acabb435964dc92480a0ee18a37f39388f410001f693db2ded01e319147f3ea11fde9a396d47e11a5f6da07ca6ec8a23ef21b4d0e2f64d9e66fe930d73c1b99f5c72a14da879cab9b728aa",
+        "_info": {
+            "hash": "0xedb4c0307e3721b0a82ecfbfb677a0760fc3a0160eb2c858beff5ecc09e6725a",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the chain id field of an authorization has\n    an incorrect encoding.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L200",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

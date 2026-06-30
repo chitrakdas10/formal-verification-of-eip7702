@@ -1,0 +1,6 @@
+DIRECTORY: PragueTests_EIP7702\eip7702_fixtures_prague\blockchain_tests\for_cancuntopragueattime15k\prague\eip7702_set_code_tx\set_code_txs_2
+--------------------------------------------------
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\blockchain_tests\for_cancuntopragueattime15k\prague\eip7702_set_code_tx\set_code_txs_2\set_code_type_tx_pre_fork.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_set_code_type_tx_pre_fork[fork_CancunToPragueAtTime15k-blockchain_test_from_state_test-tx_value_0] (Block)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\blockchain_tests\for_cancuntopragueattime15k\prague\eip7702_set_code_tx\set_code_txs_2\set_code_type_tx_pre_fork.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_set_code_type_tx_pre_fork[fork_CancunToPragueAtTime15k-blockchain_test_from_state_test-tx_value_1] (Block)
+
+Folder Summary -> Passed: 2 | Failed: 0 | Skipped: 0 | CollectionErrors: 0 | EffectiveFailed: 0

@@ -1,0 +1,178 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_auth_signature[fork_Prague-transaction_test-non_zero_address-r=2**256]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE|TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE_S_TOO_HIGH"
+            }
+        },
+        "txbytes": "0x04f8a201808007830186a09400000000000000000000000000000000000000008080c0f83df83b019400000000000000000000000000000000000000018001a10100000000000000000000000000000000000000000000000000000000000000000180a0cc37926a4c4048254e373171ff1e4ba29033f3a107197f1b6db7979c912a7610a01f491658f0539daba9137b792accbf618d1580649ead71bdf61018f26a30f321",
+        "_info": {
+            "hash": "0x77751aa50b6636fce71af69ce8c389c13ee7a097f60430c9b74fa7e528cd18e6",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where one of the signature elements is out of\n    range.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L95",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_auth_signature[fork_Prague-transaction_test-non_zero_address-s=2**256]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE|TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE_S_TOO_HIGH"
+            }
+        },
+        "txbytes": "0x04f8a201808007830186a09400000000000000000000000000000000000000008080c0f83df83b01940000000000000000000000000000000000000001800101a101000000000000000000000000000000000000000000000000000000000000000080a09408872ffea75ce0733d2e16381eafd5c2f06fb6c17769c0e3464d7d465b36a1a0163f192d6a4cd422c0daaee2612a0f4058ed89f61a8481cbf7bc3e774f200bea",
+        "_info": {
+            "hash": "0xdb450c44baf67bce38992d09db8d952fb154f82aff87b064328de1d21bd8ab2e",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where one of the signature elements is out of\n    range.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L95",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_auth_signature[fork_Prague-transaction_test-non_zero_address-v=2**8,r=s=2**256]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE|TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE_S_TOO_HIGH"
+            }
+        },
+        "txbytes": "0x04f8c501808007830186a09400000000000000000000000000000000000000008080c0f860f85e0194000000000000000000000000000000000000000180820100a1010000000000000000000000000000000000000000000000000000000000000000a101000000000000000000000000000000000000000000000000000000000000000001a0891ac2d8db8fe9c3d3a2643503a99185d91d294c8e2a79e1efe2e92a6527c124a006e6fc7df4bd9209134875d2bdc9d1c0a6a944ed7ae15aae33fc821e2228bb0e",
+        "_info": {
+            "hash": "0x33ab306bcc216d9d149d00b072e2feb48e949717e10db9cb3080be30d0289ba1",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where one of the signature elements is out of\n    range.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L95",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_auth_signature[fork_Prague-transaction_test-non_zero_address-v=2**8]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE|TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE_S_TOO_HIGH"
+            }
+        },
+        "txbytes": "0x04f88101808007830186a09400000000000000000000000000000000000000008080c0dddc0194000000000000000000000000000000000000000180820100010101a0fb9477978efd712f418797fdfb13112347c08997074a438c373e4fdf6ccaff9aa06ebfba3d04e381132bddc289c0831a8c6639fbca0de62076f923e5354a55ef97",
+        "_info": {
+            "hash": "0x7a305db988376f9d433c2f10af337dd4654f65fd7561a857da439d7b945a39ec",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where one of the signature elements is out of\n    range.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L95",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_auth_signature[fork_Prague-transaction_test-reset_delegation_address-r=2**256]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE|TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE_S_TOO_HIGH"
+            }
+        },
+        "txbytes": "0x04f8a201808007830186a09400000000000000000000000000000000000000008080c0f83df83b019400000000000000000000000000000000000000008001a10100000000000000000000000000000000000000000000000000000000000000000101a09cfa546ec7cd0dfac1f04619a8eef6726e7b100c281d63d2916f677619fad624a0638e8515c88a709537deda83ec99431874b186844e3cef2faa8a3cd966ffde05",
+        "_info": {
+            "hash": "0x3529dd0cb77ef35549950400c2853e7322f45ca10f9055185cba53427a402ec3",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where one of the signature elements is out of\n    range.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L95",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_auth_signature[fork_Prague-transaction_test-reset_delegation_address-s=2**256]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE|TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE_S_TOO_HIGH"
+            }
+        },
+        "txbytes": "0x04f8a201808007830186a09400000000000000000000000000000000000000008080c0f83df83b01940000000000000000000000000000000000000000800101a101000000000000000000000000000000000000000000000000000000000000000080a080fc51ae1e674c71acc079ba62f9d05217caaaa067053345f2f72932a87ac00fa049be4f41b666339863ecc6571a9dc2ee70b69ad8dc74019d1dd6f5e0cb9eae2e",
+        "_info": {
+            "hash": "0x64a9aed79a9bbc8ec2d98f11e93ce9e7cb980df8a5c5bece57fb4ce4156eb971",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where one of the signature elements is out of\n    range.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L95",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_auth_signature[fork_Prague-transaction_test-reset_delegation_address-v=2**8,r=s=2**256]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE|TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE_S_TOO_HIGH"
+            }
+        },
+        "txbytes": "0x04f8c501808007830186a09400000000000000000000000000000000000000008080c0f860f85e0194000000000000000000000000000000000000000080820100a1010000000000000000000000000000000000000000000000000000000000000000a101000000000000000000000000000000000000000000000000000000000000000080a006feca6543d3df28f1b223b8c9d88d5801fd8426ea6d833d1d3eee130a214d34a0274ab1cb60693118032a927580a4add9f646f2057675c9515ee640359b6ae01e",
+        "_info": {
+            "hash": "0x159123809eb14d32aa292b3073f592b83c08d9c2f8c687c71d82c2452a18378d",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where one of the signature elements is out of\n    range.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L95",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_auth_signature[fork_Prague-transaction_test-reset_delegation_address-v=2**8]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE|TransactionException.TYPE_4_INVALID_AUTHORITY_SIGNATURE_S_TOO_HIGH"
+            }
+        },
+        "txbytes": "0x04f88101808007830186a09400000000000000000000000000000000000000008080c0dddc0194000000000000000000000000000000000000000080820100010101a04c4d9034dfd5f1142ce41ff39151e898939b77a8298a0fcab1900129d9d06fb1a04275f8f60ec20c5243554e592f4385691b9a1abfd5b7b7eb6fe6fbaa6def96c7",
+        "_info": {
+            "hash": "0xad4b0b844683da50cd98c0dbbb1bb3e212f9e0724d2b9a8111c3bd1ecd743cf1",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where one of the signature elements is out of\n    range.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L95",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

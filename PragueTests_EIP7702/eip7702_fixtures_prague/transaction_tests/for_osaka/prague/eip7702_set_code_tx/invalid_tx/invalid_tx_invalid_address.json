@@ -1,0 +1,90 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_address[fork_Osaka-transaction_test-non_zero_address-oversized]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c201808007830186a09400000000000000000000000000000000000000008080c0f85df85b80950000000000000000000000000000000000000000018080a0b743a893803f9e68f17e38c3c819584781efd2a2ffcf6bd81641e3001bc12aaca032bdbcd49a474b262aa2a52e826d55a671cf50c61e31d8461c761e4b44067fa280a0045727623e64b27e407794e6ccdb26355f8758778fb033dc59edce8648a0ab64a038fbd4d34be184007f7408b33d01cc117e6eaac909a2270e8b1b0cf6a0c6be18",
+        "_info": {
+            "hash": "0x8438bb401afd1b8153a1e987320f6aff2a299c571ee690b9f87a6856fdf1ac05",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the address field of an authorization is\n    incorrectly serialized.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L399",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_address[fork_Osaka-transaction_test-non_zero_address-undersized]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c001808007830186a09400000000000000000000000000000000000000008080c0f85bf8598093000000000000000000000000000000000000018080a0cbeb39acc7ef05ea2e0c35d4e0cfe45056607edbe48fa91907bcb2cefc85beafa039336a2eae26c20488d0759d9530a2235ec1184e3143e0d9782191e4645288d101a051f6df49fd06ab0a1e5dc00c75bc89fbe0329e26805702ea72a3005c51c3253ca05595928c38bd36451f1ea5e56fe34714c0d5079e7f4cca7c839c3578966816f1",
+        "_info": {
+            "hash": "0x645980ffe4f336126dbe1bc611ed0edb17b9bb17cd10d995d8bb61ed86123b15",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the address field of an authorization is\n    incorrectly serialized.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L399",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_address[fork_Osaka-transaction_test-reset_delegation_address-oversized]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c201808007830186a09400000000000000000000000000000000000000008080c0f85df85b80950000000000000000000000000000000000000000008080a0b1a164537188a0b05cc7b0e28c5058e34a97d00d0b04366edf830646647a4f09a0252291132e99980a6844dfc4fb5f5855baf334d86d5e5e0cabf9ae82b50fe28901a0338d7109fe992dd479dd9c6f179eb540a45eb912208f2455c0a0884c676b6240a056e4919d62584ccdfe7d725aefb4b2ce0e8e3672a72ee37d0d47d8b0dfa75966",
+        "_info": {
+            "hash": "0xb6890bc510838460ce66580ec891bcac8cd8c732e77ae3419d042ffa4bccab81",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the address field of an authorization is\n    incorrectly serialized.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L399",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_address[fork_Osaka-transaction_test-reset_delegation_address-undersized]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c001808007830186a09400000000000000000000000000000000000000008080c0f85bf8598093000000000000000000000000000000000000008001a013ad4a070ef2b29b5c9cb1cd582919757d0e4488d09629c4dc0b06cdffcd140ea0498182bc07b932a88c9a07e3afa931b64b59168026cddf35a95656480b0c4f9180a0bcafaacb44a68f55605c566dcb615b25a4cad2080662841940ad6f359aaaf1a6a04281dd5500adb65daf501380254bfef3a6e41081b04ee561f6c2bd438dd6c860",
+        "_info": {
+            "hash": "0x49178d4ec49c5a2bcd77d455bf5e6bfd6e7347d8cf4c43d4efc30ecd687dad57",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the address field of an authorization is\n    incorrectly serialized.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L399",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

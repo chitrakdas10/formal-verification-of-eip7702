@@ -1,0 +1,90 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_rlp_encoding[fork_Osaka-transaction_test-non_zero_address-extra_bytes]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c101808007830186a09400000000000000000000000000000000000000008080c0f85cf85a809400000000000000000000000000000000000000018080a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee62a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c501a0dba74c5e9660f054b1e9be1529981a7ff3b2755389e77857a523951f3c834aeba056f2a4c7cd4cbab7243327dcd22624077db1265d037b365a3ea573be8a6f57ac00",
+        "_info": {
+            "hash": "0xdc231410b9eef7a5c8c574e2538d8ba34c39e4b0e6e8d5fce0cbee2612cd1d23",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction type-4 where the RLP encoding of the transaction\n    is invalid.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L623",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_rlp_encoding[fork_Osaka-transaction_test-non_zero_address-truncated_rlp]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c101808007830186a09400000000000000000000000000000000000000008080c0f85cf85a809400000000000000000000000000000000000000018080a0e91453ce91b88ec3d35e536dd0c442a89fedfba373fc2d361b2ad111c81cee62a06e0c80604d6c5fc75f6f89e0890fdb8833b3bf7d6d3df282783fad092ea918c501a0dba74c5e9660f054b1e9be1529981a7ff3b2755389e77857a523951f3c834aeba056f2a4c7cd4cbab7243327dcd22624077db1265d037b365a3ea573be8a6f57",
+        "_info": {
+            "hash": "0x67d1540a2306e0b2916ea815ceab1b0ea071e0f482b4ae66fdfc6713476015b2",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction type-4 where the RLP encoding of the transaction\n    is invalid.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L623",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_rlp_encoding[fork_Osaka-transaction_test-reset_delegation_address-extra_bytes]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c101808007830186a09400000000000000000000000000000000000000008080c0f85cf85a809400000000000000000000000000000000000000008080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebefa032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a80a0e05f0cca69a7814e2e32f9c295cb12e71c1cfac4e3e1110c734611413a2ba01ea052d7ddb1da9d4ff060d2dfaeaacf95e6479761fac39aa64b5ecedf91a1c0627300",
+        "_info": {
+            "hash": "0x2b73ccdd92db20331d3cd38ee5b8d893f3faeaf28bb38a107d4493339e4ff212",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction type-4 where the RLP encoding of the transaction\n    is invalid.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L623",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_rlp_encoding[fork_Osaka-transaction_test-reset_delegation_address-truncated_rlp]": {
+        "result": {
+            "Osaka": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8c101808007830186a09400000000000000000000000000000000000000008080c0f85cf85a809400000000000000000000000000000000000000008080a0ec9bfec2b19cd39f8839059a2f2ead6cba9d5e20a7624b79e850cba7fdf8ebefa032431a4966fe7937025125b5119c786209e755e7f46d5f62e8193e9feb26d92a80a0e05f0cca69a7814e2e32f9c295cb12e71c1cfac4e3e1110c734611413a2ba01ea052d7ddb1da9d4ff060d2dfaeaacf95e6479761fac39aa64b5ecedf91a1c062",
+        "_info": {
+            "hash": "0x423563663735b2e2ba23d35d3fa531789a78dbe6755a4e72d4a618d8738e6bce",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction type-4 where the RLP encoding of the transaction\n    is invalid.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L623",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

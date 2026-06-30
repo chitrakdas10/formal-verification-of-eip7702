@@ -1,0 +1,492 @@
+DIRECTORY: PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2
+--------------------------------------------------
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_return_OOG] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_return_RETURN] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_return_REVERT] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_return_OOG] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_return_RETURN] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_return_REVERT] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_return_OOG] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_return_RETURN] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_return_REVERT] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_return_OOG] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_return_RETURN] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_pointer_to_created_from_create_after_oog_call_again.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_pointer_to_created_from_create_after_oog_call_again[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_return_REVERT] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000001-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000001-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000001-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000001-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000002-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000002-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000002-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000002-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000004-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000004-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000004-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000004-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000005-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999533870
+    nonce: 1
+    storage: 
+    
+    actual / post: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999538070
+    nonce: 1
+    storage:
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000005-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999533870
+    nonce: 2
+    storage: 
+    
+    actual / post: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999538070
+    nonce: 2
+    storage:
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000005-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999533870
+    nonce: 2
+    storage: 
+    
+    actual / post: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999538070
+    nonce: 2
+    storage:
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000005-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999533870
+    nonce: 3
+    storage: 
+    
+    actual / post: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999538070
+    nonce: 3
+    storage:
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000006-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000006-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000006-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000006-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000007-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000007-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000007-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000007-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000008-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000008-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000008-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000008-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000009-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000009-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000009-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000009-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000a-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000a-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000a-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000a-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000b-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000b-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000b-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000b-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000c-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000c-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000c-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000c-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000d-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000d-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000d-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000d-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000e-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000e-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000e-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000e-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000f-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000f-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000f-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x000000000000000000000000000000000000000f-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000010-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000010-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000010-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000010-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000011-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000011-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000011-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000011-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000100-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999444270
+    nonce: 1
+    storage: 
+    
+    Account[...5250cff41dc160d9b1a53f89379a8a77a13ce238]
+    balance: 0
+    nonce: 1
+    storage: 
+    1 → 1
+    
+    actual / post: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999384070
+    nonce: 1
+    storage: 
+    
+    Account[...5250cff41dc160d9b1a53f89379a8a77a13ce238]
+    balance: 0
+    nonce: 1
+    storage: 
+    0 → 2500
+    1 → 1
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000100-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999444270
+    nonce: 2
+    storage: 
+    
+    Account[...b79cf285b962470681b68f7d52cc100ae421f8bb]
+    balance: 0
+    nonce: 1
+    storage: 
+    1 → 1
+    
+    actual / post: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999384070
+    nonce: 2
+    storage: 
+    
+    Account[...b79cf285b962470681b68f7d52cc100ae421f8bb]
+    balance: 0
+    nonce: 1
+    storage: 
+    0 → 2500
+    1 → 1
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000100-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999444270
+    nonce: 2
+    storage: 
+    
+    Account[...b79cf285b962470681b68f7d52cc100ae421f8bb]
+    balance: 0
+    nonce: 1
+    storage: 
+    1 → 1
+    
+    actual / post: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999384070
+    nonce: 2
+    storage: 
+    
+    Account[...b79cf285b962470681b68f7d52cc100ae421f8bb]
+    balance: 0
+    nonce: 1
+    storage: 
+    0 → 2500
+    1 → 1
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\call_to_precompile_in_pointer_context.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_call_to_precompile_in_pointer_context[fork_Osaka-precompile_0x0000000000000000000000000000000000000100-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999444270
+    nonce: 3
+    storage: 
+    
+    Account[...ab198b8ebe1c639d43f3e53239daa5c8609df7d2]
+    balance: 0
+    nonce: 1
+    storage: 
+    1 → 1
+    
+    actual / post: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999384070
+    nonce: 3
+    storage: 
+    
+    Account[...ab198b8ebe1c639d43f3e53239daa5c8609df7d2]
+    balance: 0
+    nonce: 1
+    storage: 
+    0 → 2500
+    1 → 1
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\contract_storage_to_pointer_with_storage.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_contract_storage_to_pointer_with_storage[fork_Osaka-state_test-call_type_CALLCODE] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\contract_storage_to_pointer_with_storage.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_contract_storage_to_pointer_with_storage[fork_Osaka-state_test-call_type_CALL] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\contract_storage_to_pointer_with_storage.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_contract_storage_to_pointer_with_storage[fork_Osaka-state_test-call_type_DELEGATECALL] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\delegation_replacement_call_previous_contract.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_delegation_replacement_call_previous_contract[fork_Osaka-state_test] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\double_auth.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_double_auth[fork_Osaka-state_test-second_delegation_DelegationTo.CONTRACT_A-first_delegation_DelegationTo.CONTRACT_A] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\double_auth.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_double_auth[fork_Osaka-state_test-second_delegation_DelegationTo.CONTRACT_A-first_delegation_DelegationTo.CONTRACT_B] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\double_auth.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_double_auth[fork_Osaka-state_test-second_delegation_DelegationTo.CONTRACT_A-first_delegation_DelegationTo.RESET] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\double_auth.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_double_auth[fork_Osaka-state_test-second_delegation_DelegationTo.CONTRACT_B-first_delegation_DelegationTo.CONTRACT_A] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\double_auth.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_double_auth[fork_Osaka-state_test-second_delegation_DelegationTo.CONTRACT_B-first_delegation_DelegationTo.CONTRACT_B] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\double_auth.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_double_auth[fork_Osaka-state_test-second_delegation_DelegationTo.CONTRACT_B-first_delegation_DelegationTo.RESET] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\double_auth.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_double_auth[fork_Osaka-state_test-second_delegation_DelegationTo.RESET-first_delegation_DelegationTo.CONTRACT_A] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\double_auth.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_double_auth[fork_Osaka-state_test-second_delegation_DelegationTo.RESET-first_delegation_DelegationTo.CONTRACT_B] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\double_auth.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_double_auth[fork_Osaka-state_test-second_delegation_DelegationTo.RESET-first_delegation_DelegationTo.RESET] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\eoa_init_as_pointer.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_eoa_init_as_pointer[fork_Osaka-state_test] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_call_followed_by_direct_call.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_call_followed_by_direct_call[fork_Osaka-state_test] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_contract_pointer_loop.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_contract_pointer_loop[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_contract_pointer_loop.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_contract_pointer_loop[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_contract_pointer_loop.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_contract_pointer_loop[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_contract_pointer_loop.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_contract_pointer_loop[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reentry.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reentry[fork_Osaka-state_test] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_False-final_revert_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_True-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_True-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_False-final_revert_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_True-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_True-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_False-final_revert_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_True-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_True-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_False-final_revert_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_True-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_True-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_False-final_revert_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_True-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.CONTRACT_POINTER-first_revert_True-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_False-final_revert_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_True-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False-call_order_CallOrder.POINTER_CONTRACT-first_revert_True-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_False-final_revert_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_False-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_True-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.CONTRACT_POINTER-first_revert_True-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_False-final_revert_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_False-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_True-second_revert_False-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_reverts.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_reverts[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True-call_order_CallOrder.POINTER_CONTRACT-first_revert_True-second_revert_True-final_revert_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_pointer.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_pointer[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_pointer.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_pointer[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_pointer.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_pointer[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_pointer.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_pointer[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000001-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000001-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000001-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000001-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000002-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000002-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000002-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000002-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000003-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000003-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000003-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000003-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000004-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000004-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000004-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000004-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000005-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000005-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000005-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000005-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000006-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000006-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000006-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000006-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000007-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000007-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000007-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000007-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000008-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000008-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000008-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000008-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000009-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000009-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000009-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000009-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000a-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000a-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000a-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000a-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000b-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000b-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000b-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000b-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000c-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000c-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000c-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000c-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000d-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000d-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000d-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000d-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000e-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000e-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000e-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000e-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000f-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000f-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000f-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x000000000000000000000000000000000000000f-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000010-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000010-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000010-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000010-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000011-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000011-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000011-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000011-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000100-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999526331
+    nonce: 1
+    storage: 
+    
+    Account[...d2747963c871fc4008850151be948c51653ce210]
+    balance: 0
+    nonce: 1
+    storage: 
+    1 → 1
+    
+    actual / post: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999369531
+    nonce: 1
+    storage: 
+    
+    Account[...d2747963c871fc4008850151be948c51653ce210]
+    balance: 0
+    nonce: 1
+    storage: 
+    0 → 1
+    1 → 1
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000100-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...2b34263d107ea51c9cc82bba367159388fd729dc]
+    balance: 0
+    nonce: 1
+    storage: 
+    1 → 1
+    
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999526331
+    nonce: 2
+    storage: 
+    
+    actual / post: 
+    Account[...2b34263d107ea51c9cc82bba367159388fd729dc]
+    balance: 0
+    nonce: 1
+    storage: 
+    0 → 1
+    1 → 1
+    
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999369531
+    nonce: 2
+    storage:
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000100-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999526331
+    nonce: 2
+    storage: 
+    
+    Account[...2b34263d107ea51c9cc82bba367159388fd729dc]
+    balance: 0
+    nonce: 1
+    storage: 
+    1 → 1
+    
+    actual / post: 
+    Account[...1ad9bc24818784172ff393bb6f89f094d4d2ca29]
+    balance: 999999999999999369531
+    nonce: 2
+    storage: 
+    
+    Account[...2b34263d107ea51c9cc82bba367159388fd729dc]
+    balance: 0
+    nonce: 1
+    storage: 
+    0 → 1
+    1 → 1
+[FAIL] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_precompile.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_precompile[fork_Osaka-precompile_0x0000000000000000000000000000000000000100-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+  Reason:
+    post-state mismatch
+    post / actual: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999526331
+    nonce: 3
+    storage: 
+    
+    Account[...f630bc7a34526e2f294f35f348a7f967417343cf]
+    balance: 0
+    nonce: 1
+    storage: 
+    1 → 1
+    
+    actual / post: 
+    Account[...50f3ddb599509da16f98f7ab0097796a58bcb4b1]
+    balance: 999999999999999369531
+    nonce: 3
+    storage: 
+    
+    Account[...f630bc7a34526e2f294f35f348a7f967417343cf]
+    balance: 0
+    nonce: 1
+    storage: 
+    0 → 1
+    1 → 1
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_static.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_static[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_static.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_static[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_static.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_static[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_static.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_static[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_static_reentry.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_static_reentry[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_static_reentry.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_static_reentry[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_static_reentry.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_static_reentry[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\pointer_to_static_reentry.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_pointer_to_static_reentry[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\static_to_pointer.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_static_to_pointer[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\static_to_pointer.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_static_to_pointer[fork_Osaka-state_test-sender_is_auth_signer_False-sender_delegated_True] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\static_to_pointer.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_static_to_pointer[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_False] (State)
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\state_tests\for_osaka\prague\eip7702_set_code_tx\set_code_txs_2\static_to_pointer.json:tests/prague/eip7702_set_code_tx/test_set_code_txs_2.py::test_static_to_pointer[fork_Osaka-state_test-sender_is_auth_signer_True-sender_delegated_True] (State)
+
+Folder Summary -> Passed: 216 | Failed: 12 | Skipped: 0 | CollectionErrors: 0 | EffectiveFailed: 12

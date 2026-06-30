@@ -1,0 +1,46 @@
+{
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_auth_chain_id[fork_Prague-transaction_test-non_zero_address-auth_chain_id=2**256]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8e201808007830186a09400000000000000000000000000000000000000008080c0f87df87ba10100000000000000000000000000000000000000000000000000000000000000009400000000000000000000000000000000000000018001a087957a5e76c0843bba6aa29182d022ee14ad54781079fbe91ad83634288e3800a06cd9e294d174c8b70daf565dce93946a8192c3a5a6f1f65bf65a9f6bcb0d1e8501a094263c4c4f4d4817891a4266b2dcb1b4ea0abe135893d6282687faa50b707776a01100e2e82dcbc181e70a8d09832685f3da43c43ba946f4503ffb249467b90f3f",
+        "_info": {
+            "hash": "0x11483b4908327a1470c728a7eb715627d5cb47306f6367c735225a1575b12ef6",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the chain id field of an authorization\n    overflows the maximum value.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L153",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    },
+    "tests/prague/eip7702_set_code_tx/test_invalid_tx.py::test_invalid_tx_invalid_auth_chain_id[fork_Prague-transaction_test-reset_delegation_address-auth_chain_id=2**256]": {
+        "result": {
+            "Prague": {
+                "intrinsicGas": "0x00",
+                "exception": "TransactionException.TYPE_4_INVALID_AUTHORIZATION_FORMAT"
+            }
+        },
+        "txbytes": "0x04f8e201808007830186a09400000000000000000000000000000000000000008080c0f87df87ba10100000000000000000000000000000000000000000000000000000000000000009400000000000000000000000000000000000000008080a0cd52c76c589019e1addab30d4be5cd6389da13a9f1fbf598581c7ac8f718d4e7a02ecb57a8f3d8e48c7a21f6723ae0f9be6e8503b50aa4281b01410ef8780df39f80a00a36edcfdeb9ba098c36e68e39db520d5a8b87735082c0045fce3f5a5acb5407a06bc328cd58c1aefe25d8d80f72240377f620dc23bef19066bf5e6bd22fbed4d7",
+        "_info": {
+            "hash": "0xcd32df64322981cd9133ca545a7a1cb0e7a02e067ee7668b1e32e2be4b60c36e",
+            "fixture-format": "transaction_test",
+            "comment": "`execution-specs` generated test",
+            "filling-transition-tool": "2.19.0",
+            "description": "Test sending a transaction where the chain id field of an authorization\n    overflows the maximum value.",
+            "url": "https://github.com/ethereum/execution-specs/blob/4bf8bbe745972edac5398ac32adacc1d007fa827/tests/prague/eip7702_set_code_tx/test_invalid_tx.py#L153",
+            "metadata": {
+                "opcode_count": {}
+            },
+            "reference-spec": "https://github.com/ethereum/EIPs/blob/master/EIPS/eip-7702.md",
+            "reference-spec-version": "99f1be49f37c034bdd5c082946f5968710dbfc87"
+        }
+    }
+}

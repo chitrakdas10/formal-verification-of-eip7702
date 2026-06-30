@@ -1,0 +1,5 @@
+DIRECTORY: PragueTests_EIP7702\eip7702_fixtures_prague\blockchain_tests\for_prague\prague\eip7702_set_code_tx\eip_mainnet
+--------------------------------------------------
+[PASS] PragueTests_EIP7702\eip7702_fixtures_prague\blockchain_tests\for_prague\prague\eip7702_set_code_tx\eip_mainnet\eip_7702.json:tests/prague/eip7702_set_code_tx/test_eip_mainnet.py::test_eip_7702[fork_Prague-blockchain_test_from_state_test] (Block)
+
+Folder Summary -> Passed: 1 | Failed: 0 | Skipped: 0 | CollectionErrors: 0 | EffectiveFailed: 0
