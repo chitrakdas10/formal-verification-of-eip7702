@@ -251,10 +251,3 @@ properties over the current Lean model:
   CP2: persistence of post-authorization code updates across the modeled
        failed/reverted execution boundary;
   CP3: selected execution-time delegation-resolution behavior.
-
-The correct overall wording is:
-
-  Given the Lean definitions and the stated scopes, Lean proves the selected
-  EIP-7702 correctness properties represented by the theorem files.  These
-  results support the EIP-7702 extension of the model, but they do not amount
-  to complete verification of EIP-7702, the full EVM, or the Ethereum protocol.
