@@ -181,4 +181,4 @@ For a Prague-scope EIP-7702 verification claim:
   - The recorded result does not show Prague-specific semantic failures.
 
 
-The remaining semantic failures in this run are confined to Osaka-specific precompile fixtures. They mainly involve the Osaka-only P256VERIFY precompile at 0x0100 and pointer/precompile-context cases involving MODEXP at 0x05, whose Osaka gas behavior differs from Prague. These cases are outside the Prague hard-fork scope of this work. A small number of collection errors are caused by missing fixture files and are reported separately from semantic execution failures.
+The semantic failures in this run are confined to Osaka-specific precompile fixtures. They mainly involve the Osaka-only P256VERIFY precompile at 0x0100 and pointer/precompile-context cases involving MODEXP at 0x05, whose Osaka gas behavior differs from Prague. These cases are outside the Prague hard-fork scope of this work. A small number of collection errors are caused by missing fixture files and are reported separately from semantic execution failures.
